@@ -1,0 +1,27 @@
+[Lectio1]
+De Ezechiéle Prophéta
+!Ezek 47:1-2
+1 Et convértit me ad portam domus, et ecce aquæ egrediebántur subter limen domus ad Oriéntem; fácies enim domus respiciébat ad Oriéntem, aquæ autem descendébant in latus templi dextrum, ad Merídiem altáris.
+2 Et edúxit me per viam portæ Aquilónis, et convértit me ad viam foras portam exteriórem, viam quæ respiciébat ad Oriéntem, et ecce aquæ redundántes a látere dextro.
+
+[Responsory1]
+@Tempora/111-0:Responsory7
+
+[Lectio2]
+!Ezek 47:3-5
+3 Cum egrederétur vir ad Oriéntem, qui habébat funículum in manu sua, et mensus est mille cúbitos, et tradúxit me per aquam usque ad talos;
+4 rursúmque mensus est mille, et tradúxit me per aquam usque ad génua;
+5 et mensus est mille et tradúxit me per aquam usque ad renes; et mensus est mille, torréntem quem non pótui pertransíre, quóniam intumúerant aquæ profúndi torréntis, qui non potest transvadári.
+
+[Responsory2]
+@Tempora/111-1:Responsory2
+
+[Lectio3]
+!Ezek 47:6-9
+6 Et dixit ad me: Certe vidísti, fili hóminis. Et edúxit me, et convértit ad ripam torréntis.
+7 Cumque me convertíssem, ecce in ripa torréntis ligna multa nimis ex utráque parte.
+8 Et ait ad me: Aquæ istæ, quæ egrediúntur ad túmulos sábuli Orientális, et descéndunt ad plana desérti, intrábunt mare et exíbunt: et sanabúntur aquæ,
+9 et omnis ánima vivens quæ serpit, quocúmque vénerit torrens, vivet, et erunt pisces multi satis, postquam vénerint illuc aquæ istæ: et sanabúntur et vivent ómnia ad quæ vénerit torrens.
+
+[Responsory3]
+@Tempora/111-1:Responsory3

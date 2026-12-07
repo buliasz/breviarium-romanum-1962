@@ -1,0 +1,21 @@
+[Officium]
+S. Hadriani Martyris
+(sed rubrica cisterciensis)
+S. Adriani, Martyris
+
+[Rank]
+;;Simplex;;1.1;;vide C2a
+(sed rubrica cisterciensis)
+;;Commemoratio;;1.2;;vide C2a
+
+[Rule]
+vide C2a;
+
+[Name]
+Hadriáni
+(sed rubrica cisterciensis)
+Adriáni
+
+[Lectio93]
+Hadriánus, jussu Maximiáni imperatóris apud Nicomedíam pérsequens Christiános, cum sǽpius eórum in fídei confessióne et tormentórum perpessióne constántiam demirátus esset, veheménter ea re commótus ad Christum sese convértit. Quam ob rem cum áliis vigínti tribus Christiánis conjéctus est in cárcerem; ubi eum vísitans Natália uxor, quæ et ipsa ántea in Christum credíderat, ad martýrium incéndit. Ítaque, e custódia edúctus, támdiu flagéllis cæsus est, donec intestína difflúerent. Postrémo, fractis crúribus, mánibus pedibúsque præcísis, una cum multis áliis martýrii certámen felíciter absólvit.
+&teDeum

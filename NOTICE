@@ -1,0 +1,19 @@
+breviarium-romanum-1962
+=======================
+
+The files under divinum-officium/ are copied without changes from the Divinum Officium
+project (https://github.com/DivinumOfficium/divinum-officium), commit recorded in
+divinum-officium/UPSTREAM. Divinum Officium is licensed under the MIT License:
+
+    Copyright (c) 2026 Divinum Officium
+
+The project was created by the late Laszlo Kiss and is maintained by the Divinum Officium
+Project team. We are grateful for their work.
+
+The liturgical texts themselves (the Latin Breviarium Romanum, the Vulgate and the
+translations listed in sources.yaml) are in the public domain; the MIT License covers the
+transcription, the structure and the tools. Only the files and sections listed in files.yaml
+are taken from Divinum Officium: translations whose licence is not certain are left out.
+
+This repository is not an official edition of the Breviarium Romanum and is not affiliated
+with the Divinum Officium Project.

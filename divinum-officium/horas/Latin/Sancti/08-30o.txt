@@ -1,0 +1,18 @@
+[Officium]
+Ss. Felicis et Adaucti Martyrum
+
+[Rank]
+;;Simplex;;1.1;;vide C3a
+(sed rubrica cisterciensis)
+;;Commemoratio et M.;;1;;vide C3a
+
+[Rule]
+vide C3a;
+
+[Oratio]
+Majestátem tuam, Dómine, súpplices exorámus: ut, sicut nos júgiter Sanctórum tuórum commemoratióne lætíficas; ita semper supplicatióne deféndas.
+$Per Dominum
+
+[Lectio93]
+Felix, Diocletiáno et Maximiáno imperatóribus, propter suscéptam Christi religiónem comprehénsus, in Serápidis templum addúctus est. Cui sacrificáre cum juberétur, os simulácri conspuit. Quo facto, statim serea státua córruit. Quod cum íterum ac tértio in sede Mercúrii Dianæque factum esset, impietátis et mágicæ artis accusátus, equúleo torquétur. Mox ad secúndum ab Urbe lápidem via Ostiénsi dúcitur, ut secúri ferirétur. Cui inter viam oblátus quidam Christiánus, cum Felícem agnóscens ad martýrium duci vidéret, Ego quoque, clara voce inquit, eádem, qua iste, lege vivo ego eúmdem Jesum Christum colo. Ítaque Felícem osculátus, cum eo secúri percútitur, tértio Kaléndas Septémbris. Cujus nomen cum ignótum esset Christiánis, is Adaucti nómine nobilitátus est, quod sancto Mártyri Felíci adáuctus sit ad corónam
+&teDeum

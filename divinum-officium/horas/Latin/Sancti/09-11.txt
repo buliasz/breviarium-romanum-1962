@@ -1,0 +1,19 @@
+[Officium]
+Ss. Proti et Hyacinthi Martyrum
+
+[Rank]
+;;Simplex;;1.1;;vide C3a-1
+(sed rubrica cisterciensis)
+;;Commemoratio;;1;;vide C3a-1
+
+[Rule]
+vide C3a-1
+
+[Oratio]
+Beatórum Mártyrum tuórum Proti et Hyacínthi nos, Dómine, fóveat pretiósa conféssio: et pia júgiter intercéssio tueátur.
+$Per Dominum
+
+[Lectio93]
+!Commemoratio pro Ss. Mart. Proto et Hyacintho.
+Protus et Hyacínthus fratres, beátæ Eugéniæ Vírginis eunúchi, una cum illa ab Héleno epíscopo baptizáti, ac stúdiis déditi divinárum litterárum, aliquámdiu in Ægýpto inter ascetas mira humilitáte et vitæ sanctitáte vixérunt. Sed póstea, sanctam Vírginem Eugeniam Romam prosecúti, Galliéno imperatóre, in Urbe propter christiánæ fídei professiónem comprehénsi sunt. A quibus cum nullo modo impetrári posset ut, christiánam religiónem deseréntes, deos cólerent, acérbis verbéribus cæsi, secúri feriúntur tértio Idus Septémbris.
+&teDeum

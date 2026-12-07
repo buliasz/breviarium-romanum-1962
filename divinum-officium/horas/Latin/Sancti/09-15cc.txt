@@ -1,0 +1,17 @@
+[Officium]
+S. Nicomedis Martyris
+
+[Rank]
+;;Simplex;;1.1;;vide C2a
+(sed rubrica cisterciensis)
+;;Commemoratio;;1;;vide C2a
+
+[Rule]
+vide C2a;
+
+[Oratio]
+Adésto, Dómine, pópulo tuo: ut, beáti Nicomédis Mártyris tui mérita præclára suscípiens, ad impetrándam misericórdiam tuam semper ejus patrocíniis adjuvétur.
+$Per Dominum
+
+[Lectio93]
+Nicomédes présbyter, persequénte Christiános Domitiáno imperatóre, quod corpus Felículæ Vírginis, propter confessiónem christiánæ fídei a Flacco cómite interféctæ, sepelísset, comprehéndi jussus est; ductúsque ad státuas deórum, cum eis sacrificáre velle (quod fácere jubebátur) constánter negavísset, proptérea quod sacrifícium uni Deo vero, qui regnat in cælis, deberétur, plumbátis cæsus, in eo martýrio ánimam Deo réddidit. Cujus corpus cum idem comes in profluéntem Tíberim projíci imperásset, Justus, Nicomédis cléricus diligénter conquisítum, ad muros Urbis via Nomentána honorífice in sepúlcro cóndidit.

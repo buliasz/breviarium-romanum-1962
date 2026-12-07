@@ -1,0 +1,23 @@
+[Officium]
+S. Marci Papæ Confessoris
+
+[Rank]
+;;Simplex;;1.1;;vide C4b
+(sed rubrica cisterciensis)
+;;Commemoratio et M.;;1;;vide C4b
+
+[Rule]
+vide C4b;
+
+[Name]
+Marco
+(sed rubrica 196)
+Marcum
+
+[Oratio] (nisi rubrica 1960)
+Exáudi, Dómine, preces nostras: et, interveniénte beáto Marco, Confessóre tuo atque Pontífice, indulgéntiam nobis tríbue placátus et pacem.
+$Per Dominum
+
+[Lectio93]
+Marcus, Románus, Constantíno Magno imperatóre Póntifex, instítuit ut epíscopus Ostiénsis, a quo Románus Póntifex consecrátur, pállio uterétur. Duas Romæ basílicas ædificávit, álteram in Urbe, álteram via Ardeatína; quas Constantínus, auctas, magnis munéribus exornávit. Vixit in pontificátu menses octo, sepultúsque est in cœmetério Balbínæ.
+&teDeum

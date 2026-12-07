@@ -1,0 +1,16 @@
+[Officium]
+S. Dorotheæ Virginis et Martyris
+
+[Rank]
+;;Simplex;;1.1;;vide C6-1
+
+[Rule]
+vide C6-1;
+
+[Name]
+Doróthea
+Secreta=Dorótheæ
+Postcommunio=Doróthea
+
+[Lectio93]
+Doróthea virgo, ex Cæsaréa Cappadóciæ, propter Christi confessiónem ab Apricio prǽside comprehénsa, Chrystæ et Callístæ soróribus, quæ a fide defécerant, trádita est, ut eam a propósito removérent. Sed contra factum est; nam eas Doróthea ad cultum christiánæ religiónis redúxit, propter quam étiam martýrium suscepérunt. Quare Virgo equúleo diu torta et palmis cæsa, ad extrémum cápitis damnáta, duplicatam virginitátis et martýrii palmam accépit.

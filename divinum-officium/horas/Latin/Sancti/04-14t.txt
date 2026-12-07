@@ -1,0 +1,35 @@
+[Officium]
+Ss. Tiburtii, Valeriani, et Maximi Martyrum
+
+[Rank]
+;;Simplex;;1.1;;vide C3a
+
+[Rule]
+vide C3a;
+
+[Versum 1] (tempore paschali)
+@Commune/C3p:Versum 2
+(sed rubrica 1570 aut rubrica 1617)
+@Commune/C3p
+
+[Ant 1] (tempore paschali)
+@Commune/C3p:Ant 2
+(sed rubrica 1570 aut rubrica 1617)
+@Commune/C3p
+
+[Oratio]
+Præsta, quǽsumus, omnípotens Deus: ut, qui sanctórum Mártyrum tuórum Tibúrtii, Valeriáni et Máximi sollémnia cólimus; eórum étiam virtútes imitémur.
+$Per Dominum
+
+[Lectio93]
+Valeriánus Románus nóbili génere ortus, Alexándro Sevéro imperatóre, hortátu beátæ Cæcíliæ Vírginis, quam sibi pari nobilitáte uxórem despónderat, una cum Tibúrtio fratre a sancto Urbáno Papa baptizátur. Quos ubi præféctus Urbis Almáchius Christiános esse cognóvit, et património paupéribus distribúto, Christianórum córpora sepelíre; accersítos gráviter reprehéndit: atque ubi Christum Deum constánter confiténtes, deos autem dæmoniórum inánia simulácra prædicántes videt, virgis cædi jubet. Sed cum verbéribus cogi non possent, ut Jovis simulácrum veneraréntur, immo fortes in fídei veritáte permanérent, ad quartum ab Urbe lápidem secúri feriúntur. Quorum virtútem admirátus Máximus præfécti cubiculárius, qui eos ad supplícium perdúxerat, Christiánum se esse proféssus est, cum multis prætérea præfécti minístris: qui paulo post plumbátis contúsi, omnes ex diáboli minístris, Christi Dómini Mártyres evasérunt.
+
+[Versum 2] (tempore paschali)
+@Commune/C3p:Versum 1
+(sed rubrica 1570 aut rubrica 1617)
+@Commune/C3p
+
+[Ant 2] (tempore paschali)
+@Commune/C3p:Ant 1
+(sed rubrica 1570 aut rubrica 1617)
+@Commune/C3p

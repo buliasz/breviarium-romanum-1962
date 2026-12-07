@@ -1,0 +1,33 @@
+[Officium]
+S. Petri Martyris
+
+[Rank]
+;;Duplex;;3;;vide C2a-1
+(sed rubrica 1617)
+;;Semiduplex;;2.2;;vide C2a-1
+(sed rubrica cisterciensis)
+;;Simplex;;1.2;;vide C2
+
+[Rule]
+vide C2a-1;
+9 lectiones
+
+[Oratio]
+Præsta, quǽsumus, omnípotens Deus: ut beáti Petri Mártyris tui fidem cóngrua devotióne sectémur; qui, pro ejúsdem fídei dilatatióne, martýrii palmam méruit obtinére.
+$Per Dominum
+
+[Lectio4]
+Petrus, Verónæ paréntibus Manichæórum hæresi inféctis natus, ab ipsa pæne infántia contra hǽreses pugnávit. Puer annórum septem, cum scholas frequentáret, aliquándo a pátruo hærético interrogátus quid tandem in iis didicísset, christiánæ fídei sýmbolum se didicísse respóndit; neque ullis umquam patris patruíve blandítiis aut minis a fídei constánti dimovéri pótuit. Adoléscens Bonóniam studiórum causa venit; ubi, a Spíritu Sancto ad sublimióris vitæ formam vocátus, órdinis Prædicatórum institútum suscépit.
+
+[Lectio5]
+Magno virtútum splendóre in religióne elúxit: corpus et ánimum ab omni impuritate ita custodívit, ut nullíus mortíferi peccáti labe se inquinátum umquam sénserit. Carnem jejúniis et vigíliis macerábat; mentem divínis contemplatiónibus exercébat. In salúte animárum procuránda assídue versabátur; peculiáris grátiæ dono hæréticos ácriter confutábat. Tantam in concionándo vim hábuit, ut innumerábilis hóminum multitúdo ad eum audiéndum conflúeret, multíque ad pœniténtiam converteréntur.
+
+[Lectio6]
+Tanto fídei ardóre incénsus erat, ut pro ea mortem subíre optáret, eámque a Deo grátiam eníxe precarétur. Ítaque hærétici necem, quam is paulo ante concionándo prædíxerat, illi intulérunt. Nam cum sanctæ Inquisitiónis munus géreret, illum Como Mediolánum redeúntem ímpius sicárius semel atque íterum in cápite gládio vulnerávit; jamque pene mórtuus, symbolórum fídei, quam infans viríli fortitúdine conféssus fúerat, in ipso suprémo spíritu pronuntiávit; iterúmque látera mucróne transverberátus, ad martýrii palmam migrávit in cælum, anno salútis millésimo ducentésimo quinquagésimo secúndo. Quem multis, illústrem miráculis Innocéntius quartus anno sequénti sanctórum Mártyrum número adscrípsit.
+
+[Lectio94]
+Petrus, Verónæ paréntibus Manichæórum hǽresi inféctis natus, ab ipsa pene infántia contra hǽreses pugnávit, nullis umquam patris patruíve blandítiis a fídei constánti dimótus. Adoléscens Bonóniam studiórum causa venit, ibíque órdinis Prædicatórum institútum suscépit; in quo et magno virtútum splendóre, præcípue córporis animǽque puritáte nullo umquam letháli peccáto fœdáta, et miro pœniténtiæ et contemplatiónis stúdio excélluit. In salútem animárum procurándam máximo cum fructu incúbuit, tanto fídei ardóre incénsus, ut pro ea mortem subeúndi grátiam a Deo precarétur; quam et obtínuit. Nam cum sanctæ Inquisitiónis munus gerens Como Mediolánum redíret, ab ímpio sicário in cápite gládio est vulnerátus; jamque pene mórtuus, sýmbolum fídei, quam ab infántia viríli fortitúdine defénderat, in ipso suprémo spíritu pronúntians, ad palmam martýrii evolávit, anno salútis millésimo ducentésimo quinquagésimo secúndo. Quem Innocéntius quartus anno sequénti, sanctórum Mártyrum número adscrípsit.
+&teDeum
+
+[Versum 0]
+@Commune/C2a::s/N\./Petre/

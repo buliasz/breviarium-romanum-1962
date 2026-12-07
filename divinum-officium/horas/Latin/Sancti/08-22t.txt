@@ -1,0 +1,81 @@
+[Rank]
+In Octava Assumptionis Beatæ Mariæ Virginis;;Duplex;;3.1;;vide Sancti/08-15t
+(sed rubrica 1939)
+In Octava Assumptionis Beatæ Mariæ Virginis;;Duplex majus;;4.1;;vide Sancti/08-15t
+
+[Rule]
+vide Sancti/08-15t;
+9 lectiones
+
+[Lectio1]
+De Cánticis canticórum
+!Cant 8:5-6
+5 Quæ est ista quæ ascéndit de desérto, delíciis áffluens, inníxa super diléctum suum? Sub árbore malo suscitávi te; ibi corrúpta est mater tua, ibi violáta est génitrix tua.
+6 Pone me ut signáculum super cor tuum, ut signáculum super bráchium tuum, quia fortis est ut mors diléctio, dura sicut inférnus æmulátio: lámpades ejus lámpades ignis atque flammárum.
+
+[Responsory1]
+@Sancti/08-15:Responsory1
+
+[Lectio2]
+!Cant 8:7-9
+7 Aquæ multæ non potuérunt extínguere caritátem, nec flúmina óbruent illam. Si déderit homo omnem substántiam domus suæ pro dilectióne, quasi nihil despíciet eam.
+8 Soror nostra parva, et úbera non habet; quid faciémus soróri nostræ in die quando alloquenda est?
+9 Si murus est, ædificémus super eum propugnácula argéntea; si óstium est, compingamus illud tábulis cédrinis.
+
+[Responsory2]
+@Sancti/08-15:Responsory2
+
+[Lectio3]
+!Cant 8:10-14
+10 Ego murus, et úbera mea sicut turris, ex quo facta sum coram eo, quasi pacem repériens.
+11 Vínea fuit pacífico in ea quæ habet pópulos: trádidit eam custódibus; vir affert pro fructu ejus mille argénteos.
+12 Vínea mea coram me est. Mille tui pacífici, et ducénti his qui custódiunt fructus ejus.
+13 Quæ hábitas in hortis, amíci auscúltant; fac me audíre vocem tuam.
+14 Fuge, dilécte mi, et assimilare cápreæ, hinnulóque cervórum super montes arómatum.
+
+[Responsory3]
+@Sancti/08-15:Responsory3
+
+[Lectio4]
+De Sermóne sancti Bernárdi Abbátis.
+!Serm. 4. de Assumptione, circa med.
+Non est équidem quod me magis deléctet, sed nec est quod térreat magis, quam de glória Vírginis Maríæ habére sermónem. Ecce enim si in ea laudávero virginitátem, mihi multæ vírgines post eam vidéntur offérri. Si humilitátem prædicavero, inveniéntur forte vel pauci, qui (docénte Fílio ejus) mites facti sunt et húmiles corde. Si magnificáre volúero misericórdiæ ejus multitúdinem, sunt áliqui misericórdiæ viri, étiam et mulíeres. Unum est in quo nec primam símilem visa est, nec habére sequéntem, gáudia matris habens cum virginitátis honóre. Maríæ privilégium est, non dábitur álteri: singuláre est, sed contínuo étiam indicibile invenítur.
+
+[Lectio4] (rubrica 1570)
+@CommuneM/C10:Lectio M083:s/ Quidni.*// s/$/~/
+Ac si maniféstius dicant: Quanta est hæc? aut unde ei ascendénti útique de desérto affluéntia tanta deliciárum? Nec enim pares inveniúntur delíciæ vel in nobis, quos in civitáte Dómini lætíficat flúminis ímpetus, qui a vultu glóriæ voluptátis glória potámur.
+
+[Responsory4]
+@Sancti/08-15:Responsory4
+
+[Lectio5]
+Verúmtamen non hoc tantum, si diligénter atténdas, sed céteras quoque virtútes singuláres prorsus invénies in María, quæ videbántur esse commúnes. Quæ enim vel angélica púritas virginitáti illi áudeat comparári, quæ digna fuit Spíritus sancti sacrárium fíeri, et habitáculum Fílii Dei? Quanta vero, et quam pretiósa humilitátis virtus cum tanta puritáte, cum innocéntia tanta, cum consciéntia prorsus absque delícto, imo cum tantæ grátiæ plenitúdine? Unde tibi humílitas, et tanta humílitas, o beáta? Digna plane quam respíceret Dóminus, cujus decórem concupísceret Rex, cujus odóre suavíssimo ab ætérno illo patérni sinus attraheretur accúbitu.
+
+[Lectio5] (rubrica 1570)
+Quæ est ista, quæ de sub sole, ubi nihil est nisi labor et dolor, et afflíctio spíritus, ascéndit delíciis spirituálibus áffluens?~
+@CommuneM/C10:Lectio M083:s/.* Quidni/ Quid ni/s s/$/~/
+@CommuneM/C10:Lectio M084:3 s/ / ígitur / s/ Illíus.*//
+
+[Responsory5]
+@Sancti/08-15:Responsory5
+
+[Lectio6]
+Ecce jam quibus potiumus votis ascendéntem te ad Fílium dedúximus, et prosecúti sumus saltem a longe, Virgo benedícta. Sit pietátis tuæ, ipsam, quam apud Deum grátiam invenísti, notam fácere mundo, reis véniam, medélam ægris, pusíllis corde robur, afflíctis consolatiónem, periclitántibus adjutórium, et liberatiónem sanctis tuis précibus obtinéndo. In hac quoque die solemnitátis et lætítiæ dulcíssimum Maríæ nomen cum laude invocántibus sérvulis, per te Regína clemens, grátiæ suæ múnera largiátur Jesus Christus, Fílius tuus, Dóminus noster, qui est super ómnia Deus benedíctus in sǽcula. Amen.
+
+[Responsory6]
+@Sancti/08-15:Responsory6
+
+[Lectio7]
+Léctio sancti Evangélii secúndum Lucam
+!Luc 10:38-42
+In illo témpore: Intrávit Jesus in quoddam castéllum: et múlier quædam, Martha nómine, excépit illum in domum suam. Et réliqua.
+_
+Homilía sancti Bernárdi Abbátis
+!Serm. 2. de Assumpt. B. M. V.
+Quid introísse eum dícimus in castéllum? Étiam in angustíssimum virginális úteri diversórium introívit. Dénique et múlier quædam excépit illum in domum suam. Felix múlier, cujus domus, Salvatóre suscépto, invénta est munda quidem, sed plane non vácua. Quis enim vácuam díxerit, quam salútat Ángelus grátia plenam? Neque hoc solum, sed adhuc quoque in eam superventúrum ásserit Spíritum sanctum. Ad quid, putas, nisi ut étiam superimpleat eam? Ad quid, nisi ut adveniénte jam Spíritu plena sibi, eódem superveniénte, nobis quoque superplena et superéffluens fiat?
+
+[Lectio8]
+Intret ergo domum Salvátor, et frequénter vísitet eam, quam pǽnitens Lázarus mundat, ornat Martha, et María replet intérnæ dédita contemplatióni. Sed forte curiósus quisquam requírat cur in præsénti evangélica lectióne nulla prorsus Lázari méntio fiat. Árbitror sane, ne id quidem a propósita similitúdine dissidére. Virginálem étenim domum intélligi volens Spíritus, síluit non incóngrue pæniténtiam, quæ malum útique comitátur. Absit enim ut próprii quidquam inquinamenti domus hæc aliquándo habuísse dicátur, ut in ea proínde scopa Lázari quærerétur.
+
+[Responsory8]
+@Sancti/08-15:Responsory8

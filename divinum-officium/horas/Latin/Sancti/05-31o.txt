@@ -1,0 +1,18 @@
+[Officium]
+S. Petronillæ Virginis
+
+[Rank]
+;;Simplex;;1.1;;vide C6a-1
+
+[Rule]
+vide C6a-1;
+1 et 2 lectiones
+
+[Name]
+Petroníllæ
+
+[Lectio2]
+Petronilla, sancti Petri fília, virgo forma córporis exímia, sed ánimi pulchritúdine multo præstántior fuit: quæ ægróta cum esset, a beáto Petro quæsítum est, cur, qui aliénos sanáret, fíliæ suæ sanitátem non restitúeret?  respóndit: quia sic éxpedit ei. Veruntamen, ut némini de sua potestáte dubitándi locum relínqueret, eam furgere jussit e lecto, et conuiuis ministráre. Quæ paulo post in eúndem morbum recides, ex eo cum aliquándo conualuísset, ejus fama cómotus, ne visam quidem Flaccus Comes adamáuit, enixeq. conténdit, ut sibi darétur in matrimónium.
+
+[Lectio3]
+Petronilla autem intélligens virginitáti sue, quam Jesu Christo dicárat, ab acérrimo humáni gene ris hoste parári insídias; sumpto sibi trídui spátio ad deliberándum, totum illud tepus in jejúniis, et oratióne consúmpsit, assídue petens a cælésti sponso, ne sancto propósito suo vim afférri paterétur: ítaque subuenic die tercio vírgini Deus: nam eam diuini sponsi amóre flagrántem, ubi Eucharístiam sumpsísset, ad cæléstes núptias euocauit. Cujus corpus in via Ardeatína sepúltum, póstea a Paulo primo pontífice in Basílicam príncipis Apostolórum translátum est.

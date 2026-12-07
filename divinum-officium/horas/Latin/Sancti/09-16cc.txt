@@ -1,0 +1,35 @@
+[Officium]
+Ss. Euphemiæ, Luciæ et Geminiani Martyrum
+
+[Rank]
+;;Simplex;;1.1;;vide C3
+
+[Rule]
+vide C3;
+
+[Versum 1] (nisi rubrica altovadensis)
+@Commune/C3:Versum 2
+(sed rubrica cisterciensis)
+@Commune/C3:Nocturn 2 Versum
+
+[Ant 1]
+@Commune/C3:Ant 3
+(sed rubrica cisterciensis)
+@Commune/C3:Ant Vespera:4
+
+[Oratio]
+Præsta, Dómine, précibus nostris cum exsultatióne provéntum: ut sanctórum Mártyrum Euphémiæ, Lúciæ et Geminiáni, quorum diem passiónis ánnua devotióne recólimus, étiam fídei constántiam subsequámur.
+$Per Dominum
+
+[Lectio93]
+Euphemia, Lúcia et Geminianus, in persecutióne Diocletiáni, non eódem loco, sed eódem die, martýrio coronáti sunt. Euphemia Virgo apud Chalcédonem, Prisco procónsule, vária tormentórum génera, virgárum, equúlei, rotárum, ignis constánter passa; demum béstiis objécta, una ex iis morsum sancto córpori infigénte, céteris pedes ejus lambéntibus, immaculátum spíritum Deo réddidit. Lúcia, vídua Romána, a fílio Eutropio quod Christum multos annos coluísset accusáta, in ollam pice ac plumbo ferventuem dimíttitur; unde incólumis evádens, cum ferro plumboque oneráta per Urbem ducerétur, Geminianum, nóbilem virum, constántia fídei et martýrii ad Christum convértit. Quem étiam cum multis áliis ad fidem perdúctis, várie tortum, gloriósi martýrii, abscísso cápite, sócium hábuit. Quorum córpora Máxima, múlier christiána, honorífice sepelívit.
+
+[Versum 2] (nisi rubrica altovadensis)
+@Commune/C3:Versum 1
+(sed rubrica cisterciensis)
+@Commune/C3:Nocturn 2 Versum
+
+[Ant 2]
+@Commune/C3:Ant 1
+(sed rubrica cisterciensis)
+@Commune/C3:Ant Vespera:5

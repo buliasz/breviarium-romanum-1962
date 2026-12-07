@@ -1,0 +1,21 @@
+[Officium]
+S. Agathonis Papæ et Confessoris
+
+[Rank]
+;;Duplex;;3;;vide C4b
+
+[Rule]
+vide C4b;mtv
+9 lectiones
+
+[Name]
+Agathónis
+
+[Lectio4]
+Agatho, natióne Sículus, ex doctíssimo ac sanctíssimo mónacho Románus Póntifex creátus est, anno Christi sexcentésimo septuagésimo octávo. Vir summa humanitáte, exímio ánimi candóre, singulári morum suavitáte et comitáte prǽditus, cunctórum amans, cunctis amabilíssimus. Ita demum a natúra et grátia comparátus, ut ad suprémam illam dignitátem geréndam natus seu factus esse viderétur.
+
+[Lectio5]
+Accéptis a Constantíno Pogonato lítteris ad Donum prædecessórem scriptis, pro convocando concílio œcuménico, ad diutúrnum schisma tolléndum, quo laborábat Ecclésia, et definiendas fídei controvérsias, quæ toto fere Oriénte máximas tempestátes atque ruínas excitarant, provinciáles sýnodos in Occidénte habéri curávit, in quibus Monothelitarum causa discuterétur, et damnaréntur erróres.
+
+[Lectio6]
+His præmíssis, Legátos suos, et concílii Románi, misit Constantinópolim cum binis lítteris ad imperatórem, in quibus prædícta hærési docte, fuæ ac sólide refutáta, damnatisque primáriis illíus sectatóribus, Sérgio scílicet, Cyro, Paulo, Pyrrho, Petro et áliis, antecessóres suos ab omni erróris labe immúnes hucúsque fuísse expréssis verbis declarávit. Agathónis ígitur auctoritáte sexta sýnodus universális congregáta est, in qua iídem erróres iidemque errántes damnáti fuérunt. Demum cum tres annos et quinque círciter menses sedísset, pie óbiit in Dómino, et in basílica príncipis Apostolórum sepultúræ mandátus est.

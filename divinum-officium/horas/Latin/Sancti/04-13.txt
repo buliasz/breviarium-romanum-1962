@@ -1,0 +1,103 @@
+[Officium]
+S. Hermenegildi Martyris
+
+[Rank]
+;;Semiduplex;;2.2;;vide C2a
+
+[Rule]
+vide C2a;
+9 lectiones
+Lectio1 Quad
+
+[Hymnus Vespera]
+v. Regáli sólio fortis Ibériæ,
+Hermenegílde, jubar, glória Mártyrum,
+Christi quos amor almis
+Cæli cœ́tibus ínserit.
+_
+Ut perstas pátiens, pollícitum Deo
+Servans obséquium! quo pótius tibi
+Nil propónis, et arces
+Cautus nóxia, quæ placent.
+_
+Ut motus cóhibes, pábula qui parant
+Surgéntis vítii, non dúbios agens
+Per vestígia gressus,
+Quo veri via dírigit!
+_
+Sit rerum Dómino jugis honor Patri,
+Et natum célebrent ora precántium,
+Divinúmque suprémis
+Flamen láudibus éfferant.
+Amen.
+
+[Oratio]
+Deus, qui beátum Hermenegíldum Mártyrem tuum cælésti regno terrénum postpónere docuísti: da quǽsumus nobis; ejus exémplo cadúca despícere, atque ætérna sectári.
+$Per Dominum
+
+[Hymnus Matutinum]
+@Sancti/04-13:Hymnus Vespera
+(sed rubrica tridentina)
+@:Hymnus Laudes_
+
+[Lectio1]
+@Commune/C3
+
+[Lectio2]
+@Commune/C3
+
+[Lectio3]
+@Commune/C3
+
+[Lectio4]
+Ex libro Dialogórum sancti Gregórii Papæ
+!Lib. 3 Cap. 31
+Hermenegíldus rex, Leovigíldi regis Visigothórum fílius, ab Ariána hæresi ad fidem cathólicam viro reverendíssimo Leándro Hispalénsi epíscopo, dudum mihi in amicítiis familiáriter juncto, prædicánte, convérsus est. Quem pater Ariánus, ut ad eámdem hǽresim redíret, et prǽmiis suadére, et minis terrére conátus est. Cumque ille constantíssime respondéret, numquam se veram fidem posse relínquere, quam semel agnovísset: irátus pater eum privávit regno, rebúsque exspoliávit ómnibus. Cumque nec sic virtútem mentis illíus emollíre valuísset, in arcta illum custódia conclúdens, collum manúsque illíus ferro ligávit. Cœpit ítaque Hermenegíldus rex júvenis terrénum regnum despícere, et forti desidério cæléste quærens, in cilíciis vinculátus jacens, omnipoténti Deo ad confortándum se, preces effúndere; tantóque sublímius glóriam transeúntis mundi despícere, quanto et religátus agnóverat nihil fuísse, quod potúerit auférri.
+
+[Lectio5]
+Superveniénte autem Paschális festivitátis die, intempéstæ noctis siléntio, ad eum pérfidus pater Ariánum epíscopum misit, ut ex ejus manu sacrílegæ consecratiónis communiónem percíperet, atque per hoc ad patris grátiam redíre mererétur. Sed vir Deo déditus, Ariáno epíscopo veniénti exprobrávit, ut débuit, ejúsque a se perfídiam dignis increpatiónibus répulit: quia etsi extérius jacébat ligátus, apud se tamen in magno mentis cúlmine stabat secúrus. Ad se ítaque revérso epíscopo, Ariánus pater infrémuit, statímque suos apparitóres misit, qui constantíssimum Confessórem Dei illic ubi jacébat, occíderent; quod et factum est. Nam mox ut ingréssi sunt, secúrim cérebro ejus infigentes, vitam córporis abstulérunt: hocque in eo valuérunt perimere, quod ipsum quoque, qui perémptus est, in se constíterat despexísse. Sed pro ostendénda vera ejus glória, supérna quoque non defuére mirácula. Nam cœpit in noctúrno siléntio psalmódiæ cantus ad corpus ejúsdem Regis et Mártyris audíri: atque ídeo veráciter Regis, quia et Mártyris.
+
+[Lectio6]
+Quidam étiam ferunt, quod illic noctúrno témpore accénsæ lámpades apparébant; unde et factum est, quátenus corpus illíus, ut vidélicet Mártyris, jure a cunctis fidélibus venerári debuísset. Pater vero pérfidus et parricída, commótus pœniténtia, hoc fecísse se dóluit, nec tamen usque ad obtinéndam salútem pœnítuit. Nam quia vera esset cathólica fides agnóvit, sed gentis suæ timóre pertérritus, ad hanc perveníre non méruit. Qui, obórta ægritúdine, ad extréma perdúctus est, et Leándro epíscopo, quem prius veheménter afflíxerat, Reccaredum regem fílium suum, quem in sua hæresi relinquébat, commendáre curávit, ut in ipso quoque tália fáceret, quália et in fratre suis exhortatiónibus fecísset. Qua commendatióne expléta, defúnctus est. Post cujus mortem Reccaredus rex non patrem pérfidum, sed fratrem Mártyrem sequens, ab Ariánæ hæréseos pravitáte convérsus est, totámque Visigothórum gentem ita ad veram perdúxit fidem, ut nullum in suo regno militáre permítteret, qui regni Dei hostis exsístere per hæréticam pravitátem non timéret Nec mirum quod veræ fídei prædicátor factus est, qui frater est Mártyris: cujus hunc quoque mérita ádjuvant, ut ad omnipoténtis Dei grémium tam multos redúcat.
+
+[Lectio94]
+Ex libro Dialogórum sancti Gregórii Papæ
+!Liber 3, cap. 31
+Hermenegíldus rex, Leovigíldi regis Visigothórum fílius, ab Ariána hǽresi ad fidem cathólicam viro reverendíssimo Leándro Hispalénsi epíscopo, dudum mihi in amicítiis familiáriter juncto, prædicánte, convérsus est. Quem pater Ariánus, ut ad eándem hǽresim redíret, et prǽmiis suadére, et minis terrére conátus est. Cumque ille constantíssime respondéret, nunquam se veram fidem posse relínquere, quam semel agnovísset: irátus pater eum privávit regno, rebúsque exspoliávit ómnibus; et in arcta illum custódia conclúdens, collum manúsque illíus ferro ligávit. Cœpit ítaque Hermenegíldus rex júvenis terrénum regnum despícere, et forti desidério cæléste quærens, in cilíciis vinculátus jacens, omnipoténti Deo ad confortándum se preces effúndere. Superveniénte autem Paschális festivitátis die, intempéstæ noctis siléntio ad eum pérfidus pater Ariánum epíscopum misit, ut ex ejus manu sacrílegæ consecratiónis communiónem percíperet, atque per hoc ad patris grátiam redíre mererétur. Sed vir Deo déditus, Ariáno epíscopo veniénti exprobrávit, ut débuit, ejúsque a se perfídiam dignis increpatiónibus répulit. Ad se ítaque revérso epíscopo, Ariánus pater infrémuit, statímque suos apparitóres misit, qui constantíssimum Confessórem Dei illic, ubi jacébat, occidérunt.
+&teDeum
+
+[Lectio7]
+@Commune/C2:Lectio7
+
+[Lectio8]
+@Commune/C2:Lectio8
+
+[Lectio9]
+@Commune/C2:Lectio9
+
+[Hymnus Laudes_]
+v. Nullis te génitor blandítiis trahit,
+Non vitæ cáperis dívitis ótio,
+Gemmarúmve nitóre,
+Regnandíve cupídine.
+_
+Diris non ácies te gládii minis,
+Nec terret périmens carníficis furor:
+Nam mansúra cadúcis
+Præfers gáudia cǽlitum.
+_
+Nunc nos e Súperum prótege sédibus
+Clemens, atque preces, dum cánimus tua
+Quæsítam nece palmam,
+Pronis áuribus éxcipe.
+_
+Sit rerum Dómino jugis honor Patri,
+Et Natum célebrent ora precántium,
+Divinúmque suprémis
+Flamen láudibus éfferant.
+Amen.
+
+[Hymnus Laudes]
+@:Hymnus Laudes_
+(sed rubrica tridentina)
+@:Hymnus Vespera

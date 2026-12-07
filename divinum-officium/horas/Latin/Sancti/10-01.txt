@@ -1,0 +1,17 @@
+[Officium]
+S. Remigii Episcopi et Confessoris
+
+[Rank]
+;;Simplex;;1.1;;vide C4
+(sed rubrica cisterciensis)
+;;Commemoratio;;1;;vide C4
+
+[Rule]
+vide C4;mtv
+
+[Name]
+Remígii
+
+[Lectio93]
+Remigius, epíscopus Rheménsis, flóruit Clodovéo rege Francórum; quem étiam baptizávit, et, primus ómnium, doctrína et miráculis Francos ad Christi Dómini fidem perdúxit. Ejus oratióne, mórtua puélla revíxit. Multos interpretátus est divínæ Scriptúræ libros. Ámplius septuagínta annos summa cum laude Rhemensem ecclésiam administrávit. Cujus vita et mortis sanctitátem multa, quæ consecúta sunt, mirácula comprobárunt.
+&teDeum

@@ -1,0 +1,47 @@
+[Officium]
+S. Anacleti Papæ et Martyris
+
+[Rank]
+;;Semiduplex;;2.2;;vide C2b-1
+(sed rubrica cisterciensis)
+;;Commemoratio et M.;;1;;vide C2b-1
+
+[Rule]
+vide C2b-1;
+9 lectiones
+
+[Name]
+Anacléti
+(sed communi Summorum Pontificum)
+Anaclétum
+
+[Lectio4]
+Anaclétus Atheniénsis, Trajáno imperatóre rexit Ecclésiam. Decrévit, ut epíscopus a tribus epíscopis, neque a paucióribus consecrarétur, et clérici sacris ordínibus públice a próprio epíscopo initiaréntur: et ut in Missa, perácta consecratióne omnes communicárent. Beáti Petri sepúlcrum ornávit, Pontificúmque sepultúræ locum attríbuit. Fecit ordinatiónes duas mense Decémbri, quibus creávit presbýteros quinque, diáconos tres, epíscopos sex. Sedit annos novem, menses tres, dies decem. Martýrio coronátus, sepúltus est in Vaticáno.
+
+[Lectio5]
+De Expositióne sancti Ambrósii Epíscopi in Psalmum centésimum décimum octávum.
+!Lectio v. Serm. 21.
+Príncipes persecúti sunt me gratis: et a verbis tuis trepidávit cor meum. Bene hoc Martyr dicit, quod injúste persecutiónum torménta sustíneat: qui nihil rapúerit, nullum violéntus opprésserit, nullíus sánguinem fúderit, nullíus torum putáverit esse violándum: qui nihil légibus débeat, et gravióra latrónum sustinére cogátur supplícia: qui loquátur juste, et non audiátur: qui loquátur plena salútis, et impugnétur: ut possit dícere, Cum loquébar illis, impugnábant me gratis. Gratis ígitur persecutiónem pátitur, qui impugnátur sine crímine impugnátur ut nóxius, cum sit in tali confessióne laudábilis: impugnátur quasi venéficus, qui in nómine Dómini gloriátur, cum píetas virtútum ómnium fundaméntum sit.
+
+[Lectio6]
+Vere frustra impugnátur, qui apud ímpios et infídos impietátis arcéssitur, cum fídei sit magíster. Verum qui gratis impugnátur, fortis debet esse et constans, quómodo ergo subtéxuit: Et a verbis tuis trepidávit cor meum? Trepidáre infirmitátis est, timóris atque formídinis. Sed est étiam infírmitas ad salútem, est étiam timor sanctórum. Timéte Dóminum omnes sancti ejus: et, Beátus vir, qui timet Dóminum. Qua ratióne beátus? Quia in mandátis ejus cupit nimis.
+
+[Lectio94]
+Anaclétus Atheniénsis, Trajáno imperatóre rexit Ecclésiam. Decrévit ut epíscopus a tribus epíscopis, neque a paucióribus, consecrarétur; et clérici sacris ordínibus públice a próprio epíscopo initiaréntur; et ut in Missa, perácta consecratióne, omnes communicárent. Beáti Petri sepúlcrum ornávit, Pontificúmque sepultúræ locum attríbuit. Fecit ordinatiónes duas mense Decémbri, quibus creávit presbýteros quinque, diáconos tres, epíscopos sex. Sedit annos novem, menses tres, dies decem. Martýrio coronátus, sepúltus est in Vaticáno.
+&teDeum
+
+[Lectio7] (rubrica 1570 aut rubrica 1617)
+Léctio sancti Evangélii secúndum Lucam.
+!Luc 14:26-33
+In illo témpore: Dixit Jesus turbis: Si quis venit ad me, et non odit patrem suum, et matrem, et uxórem, et fílios, et fratres, et soróres, adhuc autem et ánimam suam, non potest meus esse discípulus. Et réliqua.
+_
+Homilía sancti Gregórii Papæ.
+!Homil. 37. in Evangelia.
+Si considerémus fratres caríssimi, quæ et quanta sunt, quæ nobis promittúntur in cælis, viléscunt ánimo ómnia quæ habéntur in terris. Terréna namque substántia supérnæ felicitáti comparáta, pondus est, non subsídium. Temporális vita ætérnæ vitæ comparáta, mors est pótius dicénda quam vita, Ipse enim quotidiánus deféctus corruptiónis quid est áliud, quam quædam prolíxitas mortis? Quæ autem lingua dícere, vel quis intelléctus cápere súfficit, illa supérnæ civitátis quanta sint gáudia; Angelórum choris interésse, cum beatíssimis spirítibus glóriæ Conditóris assístere, præséntem Dei vultum cérnere, incircumscríptum lumen vidére, nullo mortis metu áffici, incorruptiónis perpétuæ múnere lætári? Sed ad hæc audíta inardéscit ánimus, jamque illic cupit assístere, ubi se sperat sine fine gaudére. Sed ad magna prǽmia perveníri non potest, nisi per magnos labóres. Unde et Paulus egrégius prædicátor dicit: Non coronábitur, nisi qui legítime certáverit.
+
+[Lectio8] (rubrica 1570 aut rubrica 1617)
+Deléctet ergo mentem magnitúdo præmiórum, sed non detérreat certámen labórum. Unde ad se veniéntibus Véritas dicit: Si quis venit ad me, et non odit patrem suum, et matrem, et uxórem, et fílios, et fratres, et soróres, adhuc autem et ánimam suam, non potest meus esse discípulus. Sed percontári libet, quómodo paréntes et carnáliter propínquos præcípimur odísse, qui jubémur et inimícos dilígere? Et certe Véritas de uxóre dicit: Quod Deus conjúnxit, homo non séparet. Et Paulus ait: Viri, dilígite uxóres vestras, sicut et Christus Ecclésiam. Ecce, discípulus uxórem diligéndam prǽdicat, cum magíster dicat: Qui uxórem non odit, non potest meus esse discípulus. Numquid áliud judex núntiat, áliud præco clamat? An simul et odísse póssumus, et dilígere? Sed si vim præcépti perpéndimus, utrúmque ágere per discretiónem valémus: ut uxórem, et eos, qui nobis carnis cognatióne conjúncti sunt, et quos próximos nóvimus, diligámus; et quos adversários in via Dei pátimur, odiéndo et fugiéndo nesciámus.
+
+[Lectio9] (rubrica 1570 aut rubrica 1617)
+Quasi enim per ódium dilígitur, qui carnáliter sápiens, dum prava nobis íngerit, non audítur. Ut autem dóminus demonstráret hoc erga próximos ódio non de affectióne procédere, sed de charitáte, áddidit prótinus, odísse et ánimam nostram. Constat ergo, quia amándo debet odísse próximum, qui sic eum odit sicut semet ipsum. tunc étenim nostram ánimam bene ódimus, cum ejus carnálibus desidérijs non acquiéscimus, cum ejus appetítum frángimus, ejus uoluptátibus reluctamur. Quæ ergo contémpta ad mélius dúcitur, quasi per ódium amátur. Sic nimírum exhibére próximis nostria odij discretiónem debémus, ut in eis et diligámus quod sunt, et habeámus ódio quod in dei nobis itínere obsístunt.
+&teDeum

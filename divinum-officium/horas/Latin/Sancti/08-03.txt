@@ -1,0 +1,131 @@
+[Officium]
+De Inventione S. Stephani Protomartyris
+
+[Rank]
+;;Semiduplex;;2.2;;vide Sancti/12-26
+(sed rubrica cisterciensis)
+;;Commemoratio;;1;;vide Sancti/12-26
+
+[Rule]
+vide Sancti/12-26;
+9 lectiones
+
+[Ant Vespera]
+@Sancti/12-26:Ant Laudes
+
+[Versum 1]
+@Commune/C2a
+
+[Versum 1] (rubrica cisterciensis)
+@CommuneCist/C2a
+
+[Ant 1]
+@Sancti/12-26
+
+[Oratio]
+@Sancti/12-26::s/natalícia/Inventiónem/
+
+[Invit]
+@Commune/C2
+
+[Lectio1]
+De Áctibus Apostolórum
+!Acts 7:51-54
+51 Dura cervíce et incircumcísis córdibus et áuribus, vos semper Spirítui Sancto resístitis: sicut patres vestri, ita et vos. 
+52 Quem prophetárum non sunt persecúti patres vestri? Et occidérunt eos, qui prænuntiábunt de advéntu Justi, cujus vos nunc proditóres et homicídæ fuístis, 
+53 qui accepístis legem in dispositióne Angelórum et non custodístis.
+54 Audiéntes autem hæc, disseccabántur córdibus suis, et stridébant déntibus in eum.
+
+[Responsory1]
+@Sancti/12-26
+
+[Lectio2]
+!Acts 7:55-58
+55 Cum autem esset plenus Spíritu Sancto, inténdens in cælum, vidit glóriam Dei, et Jesum stantem a dextris Dei. Et ait: Ecce vídeo cælos apértos, et Fílium hóminis stantem a dextris Dei. 
+56 Exclamántes autem voce magna, continuérunt aures suas, et ímpetum fecérunt unanímiter in eum. 
+57 Et ejiciéntes eum extra civitátem lapidábant: et testes deposuérunt vestiménta sua secus pedes adolescéntis, qui vocabátur Saulus. 
+58 Et lapidábant Stéphanum, invocántem et dicéntem: Dómine Jesu, súscipe spíritum meum.
+
+[Responsory2]
+@Sancti/12-26
+
+[Lectio3]
+!Acts 7:59; 8:1-2
+59 Pósitis autem génibus, clamávit voce magna: Dómine, ne státuas illis hoc peccátum. Et cum hoc dixísset, obdormívit in Dómino. Saulus autem erat conséntiens neci ejus. 
+1 Facta est autem in illa die persecútio magna in ecclésia quæ erat Jerosólymis; et omnes dispérsi sunt per regiónes Judǽæ et Samaríæ, præter Apóstolos. 
+2 Curavérunt autem Stéphanum viri timoráti, et fecérunt planctum magnum super eum.
+
+[Responsory3]
+@Sancti/12-26
+
+[Lectio4]
+Sanctórum córpora Stéphani Protomártyris, Gamaliélis, Nicodémi et Abibónis, quæ diu in obscúro ac sórdido loco jacúerant, Honório imperatóre, Luciáno presbýtero divínitus admónito, invénta sunt prope Jerosólymam. Cui Gamaliel cum in somnis apparuísset, gravi quadam et præclára senis spécie, locum jacéntium córporum commonstrávit, ímperans ut Joánnem Jerosolymitánum antístitem adíret, agerétque cum eo ut honéstius illa córpora sepeliréntur.
+
+[Responsory4]
+@Sancti/12-26
+
+[Lectio5]
+Quibus audítis Jerosolymórum antístes, finitimárum úrbium epíscopis presbyterisque convocátis, ad locum pergit; defóssos lóculos ínvenit, unde suavíssimus odor efflabátur. Cujus rei fama commóta, magna hóminum multitúdo eo convénit, multíque ex váriis morbis ægróti ac débiles sani et íntegri domum rediérunt. Sacrum autem sancti Stéphani corpus, quod summa tunc celebritáte in sanctam ecclésiam Sion illátum est, sub Theodósio junióre Constantinópolim, inde Romam, Pelágio primo summo Pontífice, translátum, in agro Veráno in sepúlcro sancti Lauréntii Mártyris collocátum est.
+
+[Responsory5]
+@Sancti/12-26
+
+[Lectio6]
+Ex libro sancti Augustíni Epíscopi de Civitáte Dei
+!Liber 22, cap. 8, circa medium
+Ad aquas Tibilitanas, epíscopo afferénte Projécto relíquias Mártyris gloriosíssimi Stéphani, ad ejus memóriam veniébat magnæ multitúdinis concúrsus et occúrsus. Ibi cæca múlier, ut ad epíscopum portántem pígnora sacra ducerétur, orávit: flores, quos ferébat, dedit; recépit, óculis admóvit, prótinus vidit. Stupéntibus qui áderant, præíbat exsúltans, viam carpens et viæ ducem ultérius non requírens. Memoráti memóriam Mártyris, quæ pósita est in castéllo Synicénsi, quod Hipponénsi colóniæ vicínum est, ejúsdem loci Lucillus epíscopus, pópulo præcedénte atque sequénte, portábat; fístula, cujus moléstia jámdiu laboráverat, et familiaríssimi sui médici, qui eam secáret, opperiebátur manus, illíus piæ sárcinæ vectatióne repénte sanáta est.
+
+[Responsory6]
+@Sancti/12-26
+
+[Lectio94]
+Sanctórum córpora Stéphani Protomártyris, Gamaliélis, Nicodémi et Abibónis, suavíssimum odórem manántia, a Joánne Jerosolymitárum antístite, invénta sunt prope Jerosólymam. Cujus rei fama commóta, magna hóminum multitúdo eo convénit, multíque ex váriis morbis ægróti ac débiles, sani et íntegri domum rediérunt. Sacrum autem sancti Stéphani corpus, quod summa tunc celebritáte in sanctam ecclésiam Sion illátum est, sub Theodósio junióre Constantinópolim, inde Romam, Pelágio primo summo Pontífice, translátum, in agro Veráno in sepúlcro sancti Lauréntii Mártyris collocátum est.
+&teDeum
+
+[Lectio7]
+@Sancti/12-26
+
+[Responsory7]
+@Sancti/12-26
+
+[Lectio8]
+@Sancti/12-26
+
+[Responsory8]
+@Sancti/12-26
+
+[Lectio9]
+@Sancti/12-26
+
+[Ant Laudes]
+@Sancti/12-26
+
+[Capitulum Laudes]
+@Sancti/12-26
+
+[Versum 2]
+@Sancti/12-26
+
+[Versum 2] (rubrica cisterciensis)
+@:Versum 1
+
+[Ant 2]
+@:Ant 1
+
+[Ant 2] (rubrica cisterciensis)
+@Sancti/12-26
+
+[Lectio Prima]
+@Sancti/12-26
+
+[Capitulum Sexta]
+@Sancti/12-26
+
+[Capitulum Nona]
+@:Lectio Prima
+
+[Versum 3]
+@Sancti/12-26
+
+[Ant 3]
+@Sancti/12-26

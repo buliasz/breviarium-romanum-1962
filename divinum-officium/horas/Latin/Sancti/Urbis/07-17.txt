@@ -1,0 +1,63 @@
+@Sancti/07-17
+
+[Rank]
+;;Duplex;;3;;vide C5
+
+[Rule]
+vide C5;mtv
+9 lectiones
+
+[Oratio]
+Deus, qui beátum Aléxium Confessórem tuum in mundi contémptu mirábilem effecísti: præsta quǽsumus; ut, intercessiónis ejus auxílio, fidéles tui terréna despíciant, et ad cæléstia semper aspírent.
+$Per Dominum
+
+[Lectio4]
+Aléxius Románus, Euphemiani senatóris fílius, piíssime ac liberalíssime in patérna domo a téneris annis educátus, assíduo christianárum virtútum exercítio ádeo in Jesu Christi amórem exársit, ut secum statúerit famíliæ nobilitátem, patrimónii amplitúdinem, mundi illécebras et voluptátes ejúsdem imitationipostponere. Quare priraa nuptiárum nocte ductam paréntum voto cónjugem peculiári Dei mónitu intáctam relíquit.
+
+[Lectio5]
+Clam ítaque e domo abscódens, illústrium orbis terræ ecclesiárum peregrinatiónem suscépit. In quo institúto cum ignótus septémdecim annos transegísset, aliquándo apud Edéssam Sýriæ urbem per imáginem sanctissimee Maríæ Vírginis ejus nómine divulgáto, ut inánem mundi glóriam declináret, inde navi discéssit: mox ad Portum Románum appúlsus, ac patri, Deo ita disponénte, óbviam factus, ab eódem in própria domo tamquam aliénus pauper hospítio recéptus est.
+
+[Lectio6]
+Hoc in loco, ut nova mundum arte delúderet, durum certámen aggréssus, inter uxóris et paréntum diútinos questus, inter famulórum contémptum, per decem et septem annos admirándæ virtútis et invíctæ patiéntiæ exémplum se prǽbuit, soli Deo notus. Post mortem scripto suo agnitus, in quo nomen, genus, et totíus vitæ cursus continebántur, Innocéntio primo Pontífice Máximo, ad ecclésiam sancti Bonifacii, quæ étiam sancti Aléxii nómine appellátur, summo honóre delátus est, ubi ad hanc usque diem pia fidélium veneratióne cólitur. Ejus diem festum senátus Románus, ut débitam erga tam insígnem concívem suum pietátem osténderet, a Summo Pontífice Cleménte décimo secúndo ritu solemnióri Romæ et in ejus districtu celebrándum impetrávit.
+
+[Lectio7]
+@SanctiM/07-18M:Lectio9: s/\!In.*?\n/!Declam. in Evang. hujus verb.\n/
+
+[Lectio8]
+@SanctiM/07-18M:Lectio10:2
+
+[Lectio9]
+@SanctiM/07-18M:Lectio11:2
+
+[Introitus]
+!Gen 12:1
+v. Egrédere de terra tua, et de cognatióne tua, et de domo patris tui, et veni in terram quam monstrábo tibi.
+!Ps 44:11-12
+Oblivíscere pópulum tuum, et domum patris tui: et concupíscet rex decórem tuum.
+&Gloria
+v. Egrédere de terra tua, et de cognatióne tua, et de domo patris tui, et veni in terram quam monstrábo tibi.
+
+[Graduale]
+!Jer 12:7
+Relíqui domum meam.
+!Ps 72:28
+V. Quia bonum mihi est adhærére Deo: pónere in Dómino Deo spem meam.
+Allelúja, allelúja.
+!Ps 5:8; 131:14
+V. Introíbo in domum tuam: hæc réquies mea in sǽculum sǽculi: hic habitábo, quóniam elégi eam. Allelúja.
+
+[Offertorium]
+!Gen 32:9
+Revértere in terram tuam, et in locum nativitátis tuæ: et benefáciam tibi.
+
+[Secreta]
+Propítius esto, Dómine, supplicatiónibus nostris: et, intercessióne beáti Aléxii Confessóris tui, ómnium nostrum ad te corda convérte; ut, a mundánis cupiditátibus expedíti, te solum pura mente sectémur.
+$Per Dominum
+
+[Communio]
+!Job 19:15 et Ps 26:10
+Inquilíni domus meæ et ancíllæ meæ sicut aliénum habuérunt me, et quasi peregrínus fui in óculis eórum: Dóminus autem assúmpsit me.
+
+[Postcommunio]
+Súmpsimus, Dómine, sacri dona mystérii humíliter deprecántes: ut beátum Aléxium Confessórem tuum, quem admirábilem in mundi contémptu prædicámus in terris, intercessórem habére mereámur in cælis.
+$Per Dominum

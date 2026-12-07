@@ -1,0 +1,41 @@
+[Officium]
+S. Ludovici Regis Franciæ Confessoris
+(sed rubrica cisterciensis)
+S. Ludovici, Regis Francorum et Confessoris
+
+[Rank]
+;;Semiduplex;;2.2;;vide C5
+(sed rubrica 1570 aut rubrica 1617)
+;;Simplex;;1.1;;vide C5
+(sed rubrica 196)
+;;Duplex;;3;;vide C5
+
+[Rule]
+vide C5;
+9 lectiones
+
+[Oratio]
+Deus, qui beátum Ludovícum Confessórem tuum de terréno regno ad cæléstis regni glóriam transtulísti: ejus, quǽsumus, méritis et intercessióne; Regis regum Jesu Christi, Fílii tui, fácias nos esse consórtes:
+$Qui tecum
+
+[Lectio4]
+Ludovícus nonus Gálliæ rex, duódecim annos natus, patre amísso, et in Blanchæ matris sanctíssima disciplína educátus, cum jam vigésimum annum in regno ágeret, in morbum íncidit: quo témpore cogitávit de recuperánda possessióne Jerosolymórum. Quamóbrem ubi convaluísset, vexíllum ab epíscopo Parisiénsi accépit: deínde mare cum ingénti exércitu trajíciens, primo prǽlio Saracénos fugávit. Sed cum ex pestiléntia magna mílitum multitúdo periísset, victus ipse captúsque est.
+
+[Lectio5]
+Rebus póstea cum Saracénis compósitis, liber rex exercitusque dimíttitur. Quinque annis in Oriénte commorátus, plúrimos Christiános a barbarórum servitúte redémit, multos étiam infidéles ad Christi fidem convértit: prætérea áliquot Christianórum urbes refécit suis súmptibus. Ínterim mater ejus migrat e vita: quare domum redíre cógitur, ubi totum se dedit pietátis offíciis.
+
+[Lectio6]
+Multa ædificávit monastéria, et páuperum hospítia: beneficéntia egéntes sublevábat: frequens visébat ægrótos, quibus ipse non solum suis súmptibus ómnia suppeditábat, sed étiam, quæ opus erant, mánibus ministrábat. Vestítu vulgári utebátur, cilício ac jejúnio corpus assídue affligébat. Sed cum íterum transmisísset, bellum Saracénis illatúrus, jamque castra in eórum conspéctu posuísset, pestiléntia decéssit in illa oratióne: Introíbo in domum tuam; adorábo ad templum sanctum tuum, et confitébor nómini tuo. Ejus corpus póstea Lutétiam Parisiórum translátum est, quod in célebri sancti Dionýsii templo asservátur et cólitur; caput vero in sacra æde sanctæ Capellæ. Ipse clarus miráculis a Bonifacio Papa octávo in sanctórum númerum est relátus.
+
+[Lectio94]
+Ludovícus nonus, Gálliæ rex, in Blanchæ matris sanctíssima disciplína educátus, pro recuperánda possessióne Jerosolymórum mare cum ingénti exércitu traíciens, primo prǽlio Saracénos fugávit. Sed cum magna mílitum multitúdo ex pestiléntia perísset, victus ipse captúsque est. Rebus compósitis, liber dimíttitur. Plúrimos in Oriénte Christiános a barbarórum servitúte redémit, multos étiam infidéles ad Christi fidem convértit. In Gálliam revérsus, multa ædificávit monastéria et páuperum hospítia; beneficéntia egéntes sublevábat, frequens visébat ægrótos, eísque ministrábat; vestítu vulgári utebátur, cilício ac jejúnio corpus assídue affligébat. Cum íterum transmisísset, bellum Saracénis illatúrus, jamque castra in eórum conspéctu posuísset, pestiléntia decéssit in illa oratióne: Introíbo in domum tuam, adorábo ad templum sanctum tuum, et confitébor nómini tuo.
+&teDeum
+
+[Lectio7]
+@Commune/C5:Lectio7 in 3 loco
+
+[Lectio8]
+@Commune/C5:Lectio8 in 3 loco
+
+[Lectio9]
+@Commune/C5:Lectio9 in 3 loco

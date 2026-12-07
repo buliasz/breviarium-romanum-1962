@@ -1,0 +1,48 @@
+[Officium]
+S. Apollinaris Episcopi et Martyris
+
+[Rank]
+;;Duplex;;3;;vide C2-1
+(sed rubrica 1570 aut rubrica 1617)
+;;Semiduplex;;2.2;;vide C2-1
+(sed rubrica 1930 aut rubrica 1962 aut rubrica 1963)
+;;Simplex;;1.1;;vide C2-1
+(sed rubrica cisterciensis)
+;;Commemoratio;;1;;vide C2-1
+
+[Rule]
+vide C2-1;
+9 lectiones;
+
+[Oratio]
+Deus, fidélium remunerátor animárum, qui hunc diem beáti Apollináris Sacerdótis tui martýrio consecrásti: tríbue nobis, quǽsumus, fámulis tuis; ut, cujus venerándam celebrámus festivitátem, précibus ejus indulgéntiam consequámur.
+$Per Dominum
+
+[Lectio4]
+Apollináris cum Príncipe Apostolórum Antiochía Romam venit; a quo, ordinátus epíscopus, Ravénnam ad Christi Dómini Evangélium prædicándum míttitur; ubi, cum ad Christi fidem plúrimos convérteret, captus ab idolórum sacerdótibus gráviter cæsus est. Cumque ipso oránte Bonifátius nóbilis vir, qui diu mutus fúerat, loquerétur, ejúsque fília immúndo spíritu liberáta esset; íterum est in illum commóta sedítio. Ítaque virgis cæsus, ardéntes carbónes nudis pédibus prémere cógitur; quem cum subjéctus ignis nihil lǽderet, ejícitur extra urbem.
+
+[Lectio5]
+Is vero latens aliquámdiu cum quibúsdam Christiánis, inde proféctus est in Æmíliam, ubi Rufíni patrícii fíliam mórtuam ad vitam revocávit; ut proptérea tota Rufíni família in Jesum Christum créderet. Quare veheménter incénsus præféctus accérsit Apollinárem, et cum eo grávius agit, ut finem fáciat disseminándi in urbe Christi fidem. Cujus cum Apollináris jussa neglígeret, equúleo cruciátur; in cujus plagas aqua fervens infúnditur, saxoque os túnditur: mox férreis vínculis constríctus inclúditur in cárcere. Quarto die impósitus in navem, míttitur in exsílium; ac facto naufrágio venit in Mysiam, inde ad ripam Danúbii, póstea in Thráciam.
+
+[Lectio6]
+Cum autem in Serápidis templo dæmon se respónsa datúrum negáret, dum ibídem Petri Apóstoli discípulus morarétur; diu conquisítus, invéntus est Apollináris: qui íterum jubétur navigáre. Ita revérsus Ravénnam, ab iísdem illis idolórum sacerdótibus accusátus, centurióni custodiéndus tráditur; qui, cum occúlte Christum cóleret, noctu Apollinárem dimísit. Re cógnita, satéllites eum persequúntur, et plagis in itínere conféctum, quod mórtuum créderent, relínquunt. Quem cum inde Christiáni sustulíssent, séptimo die exhórtans illos ad fídei constántiam, martýrii glória clarus migrávit e vita. Cujus corpus prope murum urbis sepúltum est.
+
+[Lectio94]
+Apollináris cum Príncipe Apostolórum Antiochía Romam venit; a quo, ordinátus epíscopus, Ravénnam ad Christi Dómini Evangélium prædicándum míttitur; ubi, cum ad Christi fidem plúrimos convérteret, captus ab idolórum sacerdótibus, gráviter cæsus est. Cumque ipso oránte Bonifátius nóbilis vir, qui diu mutus fúerat, loquerétur, ejúsque fília immúndo spíritu liberáta esset, íterum est in illum commóta sedítio. Quare divérsas et multíplices pœnas perpéssus est. Póstea per Æmíliam Evangélium prǽdicans, plúrimos ab idolórum cultu revocávit. Ravénnam revérsus, exhórtans Christiános ad fídei constántiam, gloriósum martýrium consummávit. Ejus corpus prope murum urbis sepúltum est.
+&teDeum
+
+[Lectio7]
+Léctio sancti Evangélii secúndum Lucam.
+!Luc 22:24-30
+In illo témpore: Facta est conténtio inter discípulos, quis eórum viderétur esse major. Et réliqua.
+_
+Homilía sancti Ambrósii Epíscopi.
+!Liber 10 in Lucæ, cap. 22, post initium.
+Regnum Dei non est de hoc mundo. Non ergo æqualitátis hómini ad Deum, sed similitúdinis æmulátio est. Solus enim Christus est plena imágo Dei, propter expréssam in se Patérnæ claritúdinis unitátem. Justus autem homo ad imáginem Dei est, si propter imitándam divínæ conversatiónis similitúdinem mundum hunc Dei cognitióne contémnat, voluptatesque terrénas verbi perceptióne despíciat, quo álimur in vitam: unde et corpus Christi édimus, ut vitæ ætérnæ possímus esse partícipes.
+
+[Lectio8]
+Non enim victus et potus nobis prǽmii loco spondétur et honóris, sed communicátio grátiæ cæléstis et vitæ. Neque duódecim throni tamquam áliqua corporális sunt receptácula sessiónis. Sed, quia sicut secúndum divínam similitúdinem júdicat Christus cognitióne córdium, non interrogatióne factórum, virtútem remúnerans, impietatémque condémnans; ita et Apóstoli in judícium spiritále formántur remuneratióne fídei et exsecratióne perfídiæ, virtúte errórem redarguéntes, sacrílegos ódio persequéntes.
+
+[Lectio9]
+Convertámur ígitur, et caveámus, ne in perditiónem áliqua inter nos de prælatióne possit esse conténtio. Si enim contendébant Apóstoli, non excusatióni obténditur, sed cautióni propónitur. Si Petrus aliquándo convértitur, qui ad primam Dómini secútus est vocem; quis potest dícere, cito se esse convérsum? Cave ergo jactántiam, cave sǽculum. Ille enim confirmáre jubétur fratres suos, qui dixit: Ómnia dimísimus, et secúti sumus te.
+&teDeum

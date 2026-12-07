@@ -1,0 +1,95 @@
+[Officium]
+S. Joannis Nepomuceni Martyris
+
+[Rank]
+;;Duplex;;3;;vide C2
+
+[Rule]
+vide C2
+9 lectiones
+Antiphonas horas
+Psalmi Dominica
+
+[Name]
+Joánnis
+
+[Oratio]
+Deus, qui ob invíctum beáti Joánnis sacramentále siléntium, nova Ecclésiam tuam martýrii coróna decorásti: da nobis ejus intercessióne et exémplo, línguam caute custodíre; ac ómnia pótius mala, quam ánimæ detriméntum, in hoc sǽculo toleráre.
+$Per Dominum
+
+[Lectio4]
+Joánnes Nepomúci Bohémiæ óppido, unde Nepomucéni cognómen duxit, a paréntibus ætáte provéctis, non sine futúræ sanctitátis præságio, flammis supra nascéntis domum mirabíliter collucéntibus, ortus est. Cum infans in gravem morbum incidísset, beátæ Vírginis ope, cui natum paréntes referébant accéptum, e vitæ perículo evásit incólumis. Egrégia índole, piáque institutióne cœléstibus indíciis obsequénte, inter sanctas religiosásque exercitatiónes puerítiam egit: nam ecclésiam frequénter adíre, ac sacerdótibus ad aras operántibus ministráre in delíciis habébat. Zatécii politióribus lítteris ad humanitátem informátus, Pragæ vero gravióribus disciplínis excúltus, philosophíæ, theologíæ, sacrorúmque cánonum magistérium et láuream eméruit. Sacerdótio initiátus, atque a sciéntia sanctórum ad lucra animárum rite comparátus, ministério verbi Dei se pénitus addíxit. Cum ígitur in vítiis exstirpándis, et revocándis in viam salútis errántibus, eloquéntia et pietáte líberes éderet fructus, inter canónicos metropolitánæ ecclésiæ Pragénsis cooptátus, mox sibi demandátam Evangélii coram rege Wencesláo quarto prædicándi provínciam suscépit, eo succéssu, ut Joánnis suásu multa rex fáceret, magnóque in honóre ejus virtútes habéret. Conspícuas tamen, quas ille óbtulit dignitátes, Dei servus, ne a divíni verbi præcónio avocarétur, constantíssime recusávit.
+
+[Lectio5]
+Régiis illum eleemósynis in páuperes erogándis præféctum, Joánna regína consciéntiæ sibi moderatórem ascívit. Cum autem Wencesláus ab offício institutóque decessísset, atque in vítia præceps abriperétur, piæ autem cónjugis obtestatiónes et mónita graváte ferret, conténdere ausus est, ut in sacramentáli judício sacerdóti crédita regínæ arcána sibi a Joánne panderéntur. At Dei miníster blandítiis primum, torméntis deínde et cárceris squalóre tentátus, nefáriæ regis cupiditáti fórtiter óbstitit. Furéntem tamen Wenceslái ánimum cura ab exsecrándo propósito nec humána nec divína jura deterrérent, suprémum agónem, quem instáre sibi athléta Christi nóverat, pópulo in concióne de impendéntibus étiam regni calamitátibus admónito, non obscúre prænuntiávit. Mox Bolesláviam proféctus, ad beátæ Vírginis imáginem antíquo cultu célebrem, cœléste præsídium ad certándum bonum certámen effúsis précibus implorávit. Inde véspere reverténtem in pervigílio Domínicæ Ascensiónis rex e fenéstra conspicátus arcéssit; cumque veheméntius urgéret, et próximam in aquis, si obluctári pérgeret, submersiónem intentáret, Joánnes invícta constántia terróres minásque refutávit. Ítaque regis império in Moldávam flumen Pragam intérfluens noctu dejéctus, illústrem martýrii corónam est consecútus.
+
+[Lectio6]
+Sacrílegum fácinus clam patrátum, et Mártyris glóriam insígne prodígium divínitus patefécit. Ubi enim exánime corpus secúndo flúmine vehi coépit, ardéntes faces aquis supernatántes et discurréntes apparuérunt. Quamóbrem ex aréna postrídie mane corpus elátum, canónici deínde, regis iram nihil timéntes, in metropolitánam ecclésiam solémni pompa intulérunt, et sepultúræ mandárunt. Cum autem in dies invícti sacerdótis memória miráculis, et máxima fidélium, eórum præcípue qui fama periclitántur, veneratióne crésceret, post annos demum ámplius trecéntos, in jurídica recognitióne córporis, quod sub humo támdiu jacúerat, lingua ejus incorrúpta et vívida repérta est: quæ sexto post anno judícibus a sede apostólica delegátis exhíbita, novo prodígio repénte intúmuit, et sub obscúrum rubórem in purpúreum commutávit. His ítaque aliísque signis rite probátis, Benedíctus décimus tértius Póntifex Máximus die décima nona mensis Mártii, anno salútis millésimo septingentésimo vigésimo nono, primum hunc sacramentális sigílli assertórem, arcáni fidem sánguine obsignántem, sanctórum Mártyrum catálogo adscrípsit.
+
+[Lectio7]
+@Sancti/09-28
+
+[Lectio8]
+@Sancti/09-28
+
+[Lectio9]
+@Sancti/09-28
+
+[Introitus]
+!Eccl. 51:30
+v. Dedit mihi Dóminus línguam mercédem meam: et in ipsa laudábo eum. (Allelúja, allelúja.)
+!Ps. 38:2.
+Dixi: Custódiam vias meas, ut non delínquam in lingua mea.
+&Gloria
+v. Dedit mihi Dóminus línguam mercédem meam: et in ipsa laudábo eum. (Allelúja, allelúja.)
+
+[Lectio]
+Léctio libri Sapiéntiæ.
+!Eccli. 21:26-31
+Stultus a fenéstra respíciet in domum: vir autem erudítus foris stabit. Stultítia hóminis auscultáre per óstium: et prudens gravábitur contumélia. Lábia imprudéntium stulta narrábunt: verba autem prudéntium statéra ponderabúntur. In ore fatuórum cor illórum: et in corde sapiéntium os illórum. Dum male dicit ímpius diábolum, maledícit ipse ánimam suam. Susúrro coinquinábit ánimam suam, et in ómnibus odiétur: et, qui cum eo mánserit, odiósus erit: tácitus et sensátus honorábitur.
+
+[Graduale]
+!Prov. 11:13.
+Qui ámbulat fraudulénter, revélat arcána: qui autem fidélis est ánimi, celat.
+!Ps. 14:1 et 3.
+V. Dómine, quis habitábit in tabernáculo tuo, aut quis requiéscet in monte sancto tuo? Qui non egit dolum in lingua sua: nec fecit próximo suo malum.
+Allelúja, allelúja.
+!Eccli. 25:11.
+V. Beátus, qui lingua sua non est lapsus, et qui non servívit indígnis se. Allelúja.
+
+[GradualeP]
+Allelúja, allelúja.
+!Eccli. 25:11.
+V. Beátus, qui lingua sua non est lapsus, et qui non servívit indígnis se. Allelúja.
+!Prov. 10:31.
+V. Lingua pravórum períbit: lingua autem sapiéntium est sánitas. Allelúja.
+
+[Tractus]
+!Prov. 11:13.
+Qui ámbulat fraudulénter, revélat arcána: qui autem fidélis est ánimi, celat.
+!Ps. 14:1 et 3.
+V. Dómine, quis habitábit in tabernáculo tuo, aut quis requiéscet in monte sancto tuo? Qui non egit dolum in lingua sua: nec fecit próximo suo malum.
+_
+!Tractus. Jac. 1, 26; 3, 2 et 7-8.
+Si quis putat se religiósum esse, non refrénans línguam suam, sed sedúcens cor suum, hujus vana est relígio.
+V. Si quis in verbo non offéndit, hic perféctus est vir.
+V. Omnis enim natúra bestiárum domántur, et dómita sunt a natúra humána: línguam autem nullus hóminum domáre potest.
+
+[Evangelium]
+@Tempora/Adv2-0
+
+[Offertorium]
+!Eccl. 42:1
+Non dúplices sermónem de revelatióne sermónis abscónditi, et eris vere sine confusióne: et invénies grátiam in conspéctu ómnium hóminum. (Allelúja.)
+
+[Secreta]
+Hæc tua, Dómine, sacra mystéria illum in nobis, quǽsumus, ignem accéndant: quo ínclitus Martyr et Sacérdos tuus Joánnes, ea peragéndo, flagrábat.
+$Per Dominum
+
+[Communio]
+!Is. 6:6-7.
+Volávit ad me unus de Séraphim: et in manu ejus cálculus, quem túlerat de altári, et tétigit os meum. (Allelúja.)
+
+[Postcommunio]
+Fragilitátem nostram, Dómine, cœléstis hæc mensa fórtium pane confírmet: qui beáti Mártyris et Sacerdótis tui Joánnis tentátam contra honórem sacraménti constántiam, júgiter áluit ad victóriam.
+$Per Dominum

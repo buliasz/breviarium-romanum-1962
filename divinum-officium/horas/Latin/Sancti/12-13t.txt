@@ -1,0 +1,27 @@
+@Sancti/12-13
+
+[Rule]
+vide C6;
+9 lectiones;
+Doxology=Nat
+Commemoratio3
+In 1 Nocturno Lectiones ex Commune in 1 loco;
+In 3 Nocturno Lectiones ex Commune in 2 loco;
+
+[Responsory1]
+@Sancti/12-13:Responsory4
+
+[Responsory2]
+@Sancti/12-13:Responsory5
+
+[Responsory3]
+@Sancti/12-13:Responsory6
+
+[Responsory4]
+@Commune/C6:Responsory1
+
+[Responsory5]
+@Commune/C6:Responsory2
+
+[Responsory6]
+@Commune/C6:Responsory3

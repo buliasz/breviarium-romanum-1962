@@ -1,0 +1,20 @@
+[Officium]
+S. Barbaræ Virginis et Martyris
+
+[Rank]
+;;Simplex;;1.1;;vide C6
+(sed rubrica altovadensis)
+;;Duplex;;3;;ex C6
+
+[Rule]
+vide C6;
+(rubrica altovadensis)
+12 lectiones
+
+[Name]
+Bárbaræ
+Postcommunio=Bárbara
+
+[Oratio] (rubrica praedicatorum)
+Exáudi nos, Deus, salutáris noster: ut, sicut de beátæ Bárbaræ Vírginis et Mártyris tuæ festivitáte gaudémus, ita piæ devotiónis erudiámur afféctu.
+$Per Dominum

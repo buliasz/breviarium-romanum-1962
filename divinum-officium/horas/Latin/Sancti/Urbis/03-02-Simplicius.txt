@@ -1,0 +1,23 @@
+[Officium]
+S. Simplicii III Papæ et Confessoris
+
+[Rank]
+;;Duplex;;3;;vide C4b
+
+[Rule]
+vide C4b;
+9 lectiones
+
+[Name]
+Simplícii
+(sed communi Summorum Pontificum)
+Simplícium
+
+[Lectio4]
+Simplícius, Tiburtinus, patre Castorio, próxime post sanctum Hilarum Románæ Ecclésiæ principátum suscépit, ac difficíllimis tempóribus (cum magna ex parte christiáni orbis cathólica fides, ob cunctos fere príncipes hærési inféctos, nutáret) summa vigilántia gubernávit. Leóni imperatóri peténti, ut rata haberéntur concéssa ab epíscopis sýnodi Chalcedonénsis ecclésiæ Constantinopolitánæ privilégia, veheméntius réstitit, misso étiam eam ob causam Constantinópolim suo legáto. Eádem pastorále sollicitúdine plúrimum laborávit, ut Timótheus Ælurus Alexandrinse ecclésiæ invásor, qui Constantinópoli líbere degens, adnitebátur quam máxime propagáre hǽresim, novúmque Zenónis imperatóris ópera cogi concílium, pellerétur in exsílium, sicque integritáti suæ Alexandrína redderétur ecclésia. Reliquórum item perduéllium pro nova sýnodo indicénda conátibus fórtiter óbstitit, ásserens nova concília non fácile convocánda, nisi cum áliquid in pravis sénsibus novum, aut in assertióne dógmatum emersísset ambíguum.
+
+[Lectio5]
+Damnávit íterum Petrum Moggum, altertmi Alexandrínæ sedis invasorem, curavitque, ut ex urbe pellerétur, ne áliquos módicæ fídei inficeret, et ad perversitátis suæ factiónem pertráheret. Timótheo Solofaciolo, legítimo ejúsdem ecclésiæ antístiti, juxta prístinum institútum, per suos legátos erróris sui condonationem expeténti, idcírco quod timóre pertérritus Dioscorum ad altáre nominásset, véniam impértiit. Antiochéni epíscopi electiónem ad seditiónes vitándas Constantinópoli in concílii Nicǽni præjudícium peráctam, ea lege ratam hábuit, ut deínceps, secúndum patrum definitiónes, Orientali comprovincialium episcopórum sýnodo, creatio Antiochéni pontíficis reservarétur. Oblatiónes ecclésiæ ita partiéndas esse præcépit, ut una dumtáxat pórtio epíscopo, una ítidem clero, duæ vero in ecclésiæ fábricam et peregrínos ac páuperes erogaréntur. Zenónem epíscopum Hispalénsem vicária Sedis apostólicæ auctoritáte fulcivit, ne apostólicæ institutiónis decréta et sanctórum términos patrum in Hispániis transcéndi permítteret.
+
+[Lectio6]
+Státuit in Urbe hebdómadas, ut, propter baptísmum, et pœniténtiam peténtes, presbýteri quidem de regióne prima apud sanctum Paulum, de tértia apud sanctum Lauréntium, et de séptima apud sanctum Petrum manérent. Dedicávit basílicas sancti Stéphani in Cœlio monte, sancti Andréæ Apóstoli juxta sanctam Maríam, item áliam sancti Stéphani juxta sanctum Lauréntium, ac postrémo sanctæ Bibianse Mártyris allam intra Urbem juxta palátium Liciniánum; itémque vasa complúra tum argéntea, tum áurea Románæ cóntulit Ecclesise. Demum Zenóne imperatóre, et Odoære Itáliæ rege, migrávit ad Dóminum. Hábuit ordinatiónes tres mense Decémbri, quibus creávit presbýteros quinquagínta octo, diáconos quíndecim, epíscopos per divérsa loca trigínta sex. Sacerdótium administrávit annos quíndecim, menses quinque, et dies decem.

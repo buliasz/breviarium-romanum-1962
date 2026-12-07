@@ -1,0 +1,87 @@
+[Officium]
+S. Elisabeth Reg. Portugaliæ Viduæ
+
+[Rank]
+;;Semiduplex;;2.2;;vide C7a
+
+[Rule]
+vide C7a;
+9 lectiones
+
+[Hymnus Vespera]
+v. Domáre cordis ímpetus Elísabeth
+Fortis, inópsque Deo
+Servíre, regno prǽtulit.
+_
+En fúlgidis recépta cæli sédibus,
+Sidereǽque domus
+Ditáta sanctis gáudiis,
+_
+Nunc regnat inter cǽlites beátior,
+Et premit astra, docens
+Quæ vera sint regni bona.
+_
+Patri potéstas, Filióque glória,
+Perpetuúmque decus
+Tibi sit alme Spíritus.
+Amen.
+
+[Versum 1]
+V. Ora pro nobis, beáta Elísabeth.
+R. Ut digni efficiámur promissiónibus Christi.
+
+[Ant 1]
+Et nunc, reges, * intellígite, erudímini, qui judicátis terram.
+
+[Oratio]
+Clementíssime Deus, qui beátam Elísabeth regínam, inter céteras egrégias dotes, béllici furóris sedándi prærogatíva decorásti: da nobis, ejus intercessióne; post mortális vitæ, quam supplíciter pétimus, pacem, ad ætérna gáudia perveníre.
+$Per Dominum
+
+[Invit]
+Laudémus Deum nostrum * In sanctis opéribus beátæ Elísabeth.
+
+[Hymnus Matutinum]
+@Sancti/07-08:Hymnus Vespera
+
+[Lectio4]
+Elísabeth Aragóniæ régibus ortam, Christi anno millésimo ducentésimo septuagésimo primo, in præságium futúræ sanctimóniæ, paréntes, præter morem relícto matris aviæque nómine, a magna ejus matértera, Thuríngiæ dómina, sancta Elísabeth, in baptísmo nominátam voluére. Ubi nata est, statim pátuit quam felix regum regnorúmque esset futúra pacátrix; natalícia enim ejus lætítia perniciósas ávi patrísque dissensiónes in concórdiam convértit. Pater vero, crescéntis póstea fíliæ admirátus índolem, affirmábat fore, ut una Elísabeth réliquas Aragoniórum regum sánguine creátas féminas virtúte longe superáret. Sic cæléstem ipsíus vitam in contemnéndo córporis ornátu, in fugiéndis voluptátibus, in jejúniis frequentandis, in divínis précibus assídue recitándis, in caritátis opéribus exercéndis, venerátus, rerum suárum regnique felicitátem uníus fíliæ méritis referébat accéptam. Tandem, ubíque nota et a multis princípibus exoptáta, Dionýsio Lusitániæ regi christiánis cæremóniis rite est in matrimónium collocáta.
+
+[Lectio5]
+Juncta conjúgio, non minórem excoléndis virtútibus quam líberis educándis óperam dabat, viro placére studens, sed magis Deo. Médiam fere anni partem solo pane tolerábat et aqua; quæ in quodam ipsíus morbo divínitus versa est in vinum, cum id a médicis præscríptum bíbere recusásset. Páuperis féminæ ulcus horréndum exosculáta, derepénte sanávit. Pecúnias paupéribus distribuendas, ut regem latérent, hibérno témpore in rosas convértit. Vírginem cæcam a nativitáte illuminávit; multos álios solo crucis signo a gravíssimis morbis liberávit; plúrima id genus mirácula patrávit. Monastéria, collégia et templa non modo exstrúxit, sed étiam magnífice dotávit. In regum discórdiis componéndis admirábilis fuit; in privátis publicísque mortálium sublevándis calamitátibus indeféssa.
+
+[Lectio6]
+Defúncto rege Dionýsio, sicut virgínibus in prima ætáte, in matrimónio conjúgibus, ita víduis in solitúdine fuit ómnium virtútem exémplar. Íllico enim religiósis sanctæ Claræ véstibus indúta, régio fúneri constánter intérfuit, ac paulo post, Compostéllam proficíscens, multa ex holosérico, argénto, auro, gemmísque donária pro regis ánima óbtulit. Inde revérsa domum, quidquid sibi carum aut pretiósum supérerat, in sacros ac pios usus convértit; absolvendóque suo vere régio Conimbricénsi vírginum cœnóbio, et aléndis paupéribus, et protegéndis víduis, defendéndis pupíllis, míseris ómnibus juvándis inténta, non sibi, sed Deo, et mortálium ómnium cómmodis vivébat. Reges duos, fílium et génerum, pacificatúra Stremotium nóbile óppidum véniens, morbo ex itínere contrácto, ibídem a Vírgine Deípara, visitáta, sanctíssime óbiit, anno millésimo trecentésimo trigésimo sexto die quarta Júlii. Post mortem multis miráculis cláruit, præsértim suavíssimo córporis jam per annos fere trecéntos incorrúpti odóre; semper étiam regínæ sanctæ cognoménto célebris. Tandem anno jubilǽi, et nostræ salútis millésimo sexcentésimo vigésimo quinto, totíus christiáni orbis concúrsu et appláusu, ab Urbáno octávo rite inter Sanctos adscrípta est.
+
+[Lectio94]
+Elísabeth Aragóniæ régibus orta est anno Christi millésimo ducentésimo septuagésimo primo. Natális ejus lætítia perniciósas avi patrísque dissensiónes in concórdiam convértit, ex quo statim pátuit, quam felix regum regnorúmque esset futúra pacátrix. In castigándo córpore, in précibus assídue recitándis, in caritátis opéribus exercéndis admirábilis fuit. Dionýsio Lusitániæ regi in matrimónium trádita, non minórem excoléndis virtútibus quam líberis educándis óperam dabat, viro placére studens, sed magis Deo. Monastéria, collégia et templa non modo exstrúxit, sed étiam magnífice dotávit. In regum discórdiis componéndis admirábilis fuit, in privátis publicísque mortálium sublevándis calamitátibus indeféssa et miráculis clara. Defúncto rege Dionýsio, cum hábitum Seráphici órdinis induísset, quidquid sibi carum aut pretiósum supérerat, pro regis ánima templo Compostelláno óbtulit, et in sacros ac pios usus convértit. Dénique reges duos, fílium et génerum, pacificatúra, morbo ex itínere contrácto, a Vírgine Deípara visitáta, sanctíssime óbiit. Eam, miráculis claram, Urbánus octávus inter Sanctos adscrípsit.
+&teDeum
+
+[Hymnus Laudes]
+v. Opes decúsque régium relíqueras,
+Elísabeth, Dei dicáta númini:
+Recépta nunc beáris inter Ángelos;
+Libens ab hóstium tuére nos dolis.
+_
+Præi, viámque, dux salútis, índica:
+Sequémur: O sit una mens fidélium,
+Odor bonus sit omnis áctio, tuis
+Id ínnuit rosis opérta cáritas.
+_
+Beáta cáritas, in arce síderum
+Potens locáre nos per omne sǽculum:
+Patríque, Filióque summa glória,
+Tibíque laus perénnis, alme Spíritus. 
+Amen.
+
+[Versum 2]
+V. Méritis et précibus beátæ Elísabeth.
+R. Propítius esto, Dómine, pópulo tuo.
+
+[Ant 2]
+Tu glória Jerúsalem, * tu lætítia Israël, tu honorificéntia pópuli tui.
+
+[Versum 3]
+@:Versum 1
+
+[Ant 3]
+Elísabeth, * pacis et pátriæ mater, in cælo triúmphans, dona nobis pacem.

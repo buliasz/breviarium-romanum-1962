@@ -1,0 +1,25 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyyaml
+      - name: Every file has a listed source
+        run: python tools/check_files.py
+      - name: Copy matches the recorded Divinum Officium commit
+        run: |
+          read -r url commit _ < divinum-officium/UPSTREAM
+          git init -q upstream && cd upstream
+          git fetch -q --depth 1 "$url" "$commit" && git checkout -q FETCH_HEAD
+          cd .. && python tools/import_divinum_officium.py upstream --check

@@ -1,0 +1,22 @@
+[Officium]
+S. Zephyrini Papæ et Martyris
+
+[Rank]
+;;Simplex;;1.1;;vide C2b-1
+(sed rubrica cisterciensis)
+;;Commemoratio;;1;;vide C2b-1
+
+[Rule]
+vide C2-1b;
+9 lectiones
+
+[Name]
+Zephyrínum
+
+[Oratio] (nisi communi Summorum Pontificum)
+Præsta, quǽsumus, omnípotens Deus: ut beáti Zephyríni, Mártyris tui atque Pontíficis, cujus gaudémus méritis, instruámur exémplis.
+$Per Dominum
+
+[Lectio93]
+Zephyrinus Románus Sevéro imperatóre ad regéndam Ecclésiam assúmptus, sancívit, ut qui ordinándi essent, opportúno témpore et multis præséntibus cléricis et láicis, de more sacris initiaréntur; doctique ac spectátæ vitæ hómines ad id offícii munus deligeréntur. Decrevit prætérea, ut rem divínam faciénti epíscopo sacerdótes omnes astarent. Idem instítuit ut patriárcha, primas, metropolitánus advérsus epíscopum non ferant senténtiam, nisi apostólica auctoritáte fulti. Vixit in pontificátu annos decem et octo, dies decem et octo. Hábuit ordinatiónes quátuor mense Decémbri, quibus creávit presbýteros trédecim, diáconos septem, epíscopos per divérsa loca trédecim. Antoníno imperatóre martýrio coronátus est, et sepúltus via Appia prope cemeterium Callísti, séptimo Kaléndas Septémbris.
+&teDeum

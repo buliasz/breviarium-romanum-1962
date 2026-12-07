@@ -1,0 +1,23 @@
+[Officium]
+S. Sergii I Papæ et Confessoris
+
+[Rank]
+;;Duplex;;3;;vide C4b
+
+[Rule]
+vide C4b;
+9 lectiones
+
+[Name]
+Sérgii
+(sed communi Summorum Pontificum)
+Sérgium
+
+[Lectio4]
+Sérgius, Antiochénus génere, Tibério patre, Panórmi in Sicília natus, Conone vita functo, anno Christi sexcentésimo octogésimo séptimo, anuente Deo, et suffragántibus ómnium votis, in sacro Lateranénsi palátio assúmptus, fœdíssimum schisma, quod exarchi imperatóris avarítia et Paschális archidiáconi ambítio excitarant, in ipso ortu exstínxit. Adeodato Pontífice Romam véniens, in Ecclésiæ Románæ clerum ab eódem ascítus, et a Leóne hujus nóminis secúndo présbyter títuli sanctæ Susánnæ ordinátus, ímpigre suo múnere defúnctus est.
+
+[Lectio5]
+Cánones a Græcis sextas sýnodo dein affictos, instánte licet et dira minánte imperatdre, admíttere nóluit, sed ut spurios, non sine vitæ perículo, constánter abjécit. Magnam Domínicæ crucis portiónem, revelánte Deo a se invéntam, in basílica Constantiniána populoadorandamcollocavit. Corpus sancti Leónis in obscúro cdnditum ángulo, Dei nutu, inde amóvit, et ornatiori loco ómnibus coléndum expósuit. Basílicam demum Vaticánam inmimeris donis ornávit, egrégiis certe amóris sui erga Príncipem Apostolórum monuméntis.
+
+[Lectio6]
+Chilianum et sócios martýrio deínde afféctos in Germániam, Willibrórdum et Switbértum cum sóciis in Frisiam aliásque circumjéctas regiónes misit, in quibus máximum paganórum númerum ad Christi fidem convertérunt. Coadvallum Britonum regem Romam veniéntem excépit, et sacro baptísmate tinxit. Ravennátibus Damiánum, Leodiensibus Ubertum, Britannis Berectualdum epíscopos ordinávit. Státuit ut Liturgiæ sacræ pius versus: Agnus Dei, qui tollis peccáta mundi, miserére nobis, adderétur. Méritis dénique plenus, postquam sedísset trédecim annis, ménsibus octo, sancto fine quiévit, ac sepúltus est in Vaticáno.
