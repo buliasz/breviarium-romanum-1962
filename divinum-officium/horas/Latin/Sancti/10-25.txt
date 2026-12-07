@@ -1,0 +1,23 @@
+[Officium]
+Ss. Chrysanthi et Dariæ Martyrum
+
+[Rank]
+;;Simplex;;1.1;;vide C3
+
+[Rule]
+vide C3;
+(rubrica tridentina)1 et 2 lectiones
+
+[Oratio]
+Beatórum Mártyrum tuórum, Dómine, Chrysánthi et Daríæ, quǽsumus, adsit nobis orátio: ut, quos venerámur obséquio, eórum pium júgiter experiámur auxílium.
+$Per Dominum
+
+[Lectio2] (rubrica tridentina)
+@:Lectio93: s/Deínde.*//
+
+[Lectio3] (rubrica tridentina)
+@:Lectio93: s/.*(Deínde)/$1/
+
+[Lectio93]
+Chrysanthus et Daría cónjuges, nóbili génere nati, fide étiam clarióres, quam Daría, maríti ópera, cum baptísmo suscéperat; Romæ innumerábilem hóminum multitúdinem, hæc mulíerum, ille virórum, ad Christum convertérunt. Quare Celerinus præféctus comprehénsos trádidit Cláudio tribúno, qui jussit a milítibus Chrysanthum vinctum cruciátibus torquéri; sed víncula ómnia resolúta sunt, mox cómpedes, in quos conjéctus fúerat, confrácti. Deínde, bovis corio inclúsum, in ardentíssimo sole constítuunt. Tum, pédibus ac mánibus caténa constríctis, in obscúrum cárcerem detrúdunt; ubi, solútis caténis, claríssima lux locum illustrávit. Daría veri in lupánar compúlsa, leónis tutéla, dum in oratióne defíxa est, a contumélia divínitus defénsa est. Dénique in arenariam, quæ est via Salária, utérque ductus, effóssa terra, lapídibus óbruti, parem martýrii corónam adépti sunt.
+&teDeum

@@ -1,0 +1,58 @@
+[Rank]
+Quarta die infra Octavam Epiphaniæ;;Semiduplex;;5.6;;ex Sancti/01-06
+
+[Rank] (rubrica 196 aut rubrica 1955)
+Die Nona Januarii;;Feria;;1.2;;vide Sancti/01-06
+
+[Rule]
+ex Sancti/01-06
+Lectio1 tempora
+Doxology=Epi
+9 lectiones
+Feria Te Deum
+Infra octavam Epiphaniæ Domini
+
+[Ant 1]
+@Sancti/01-08:Ant 3
+
+[Responsory1]
+@Sancti/01-06:Responsory1InfraOctavam
+
+[Responsory2]
+@Sancti/01-06:Responsory2
+
+[Responsory3]
+@Sancti/01-06:Responsory3
+
+[Lectio4]
+Sermo sancti Leónis Papæ
+!Sermo 1 de Epiphania
+Celebráto próximo die, quo intemeráta virgínitas humáni géneris édidit Salvatórem, Epiphaníæ nobis, dilectíssimi, veneránda festívitas dat perseverántiam gaudiórum: ut inter cognatárum solemnitátum vicína sacraménta, exsultatiónis vigor, et fervor fídei non tepéscat. Ad ómnium enim hóminum spectat salútem, quod infántia mediatóris Dei et hóminum, jam univérso declarabátur mundo, cum adhuc exíguo detinerétur oppídulo.
+
+[Lectio5]
+Quamvis enim Israëliticam gentem, et ipsíus gentis unam famíliam delegísset, de qua natúram univérsæ humanitátis assúmeret: nóluit tamen intra matérnæ habitatiónis angústias ortus sui látere primórdia: sed mox ab ómnibus vóluit agnósci, qui dignátus est pro ómnibus nasci. Tribus ígitur Magis in regióne Oriéntis stella novæ claritátis appáruit, quæ illústrior céteris pulchriorque sidéribus, fácile in se intuéntium óculos animósque convérteret: ut conféstim adverterétur, non esse otiósum, quod tam insólitum videbátur.
+
+[Lectio6]
+Dedit ergo aspiciéntibus intelléctum, qui prǽstitit signum: et quod fecit intélligi, fecit inquíri, et se inveniéndum óbtulit requisítus. Sequúntur tres viri supérni lúminis ductum, et prævii fulgoris indícium inténta contemplatióne comitántes, ad agnitiónem veritátis, grátiæ splendóre ducúntur: qui humáno sensu significátum sibi Regis ortum æstimavérunt in civitáte régia esse quæréndum. Sed qui servi suscéperat formam, et non judicáre vénerat, sed judicári, Béthlehem præelégit nativitáti, Jerosólymam passióni.
+
+[Lectio7]
+Léctio sancti Evangélii secúndum Matthǽum
+!Matt 2:1-12
+Cum natus esset Jesus in Béthlehem Juda in diébus Heródis regis, ecce Magi ab Oriénte venérunt Jerosólymam, dicéntes: Ubi est qui natus est Rex Judæórum? Et réliqua.
+_
+De Homilía sancti Gregórii Papæ
+!Ex Homilía 10 in Evangelia
+Magnum vero nobis áliquid Magi ínnuunt, quod in regiónem suam per áliam viam revertúntur. In eo namque quod admóniti fáciunt, nobis profécto insínuant quid faciámus. Régio quippe nostra paradísus est: ad quam, Jesu cógnito, redíre per viam, qua vénimus, prohibémur. A regióne étenim nostra superbiéndo, inobediendo, visibília sequéndo, cibum vétitum gustándo discéssimus: sed ad eam necésse est, ut flendo, obediéndo, visibília contemnéndo, atque appetítum carnis refrenándo redeámus.
+
+[Lectio8]
+Per áliam ergo viam ad regiónem nostram regrédimur: quóniam qui a paradísi gáudiis per delectaménta discéssimus, ad hæc per laménta revocámur. Unde necésse est, fratres caríssimi, ut semper pávidi, sempérque suspécti, ponámus ante óculos cordis, hinc culpas óperis, illinc judícium extrémæ districtiónis. Pensémus, quam distríctus judex véniat, qui judícium minátur, et latet: terróres peccatóribus inténtat, et tamen adhuc sústinet: et idcírco veníre cítius differt, ut minus invéniat quod condémnet.
+
+[Lectio9]
+Puniámus flétibus culpas, et cum Psalmistæ voce, præveniámus fáciem ejus in confessióne. Voluptátum nos ergo fallácia nulla decípiat, nulla vana lætítia sedúcat. In próximo namque est judex, qui dixit: Væ vobis, qui ridétis nunc; quia lugébitis et flébitis. Hinc enim Sálomon ait: Risus dolóri miscébitur: et, Extréma gáudii luctus óccupat. Hinc íterum dicit: Risum deputávi errórem, et gáudio dixi, Quid frustra decíperis? Hinc rursus ait: Cor sapiéntium ubi tristítia est: et cor stultórum ubi lætítia.
+&teDeum
+
+[Ant 2]
+Vídimus stellam ejus * in Oriénte, et vénimus cum munéribus adoráre Dóminum.
+
+[Ant 3]
+Interrogábat * Magos Heródes: Quod signum vidístis super natum Regem? Stellam vídimus fulgéntem, cujus splendor illúminat mundum.

@@ -1,0 +1,25 @@
+[Officium]
+Ss. Vitalis et Agricolæ, Martyrum
+
+[Rank]
+;;Simplex;;1.1;;vide C3a
+
+[Rule]
+vide C3a;
+
+[Name]
+Vitális et Agrícolæ
+
+[Versum 1] (rubrica divino et feria 2)
+@Commune/C3a:Versum 2
+
+[Oratio]
+v. Præsta, quǽsumus, omnípotens Deus: ut, qui sanctórum Mártyrum tuórum Vitális et Agrícolæ solémnia cólimus, eórum apud te intercessiónibus adjuvémur.
+$Per Dominum
+
+[Oratio] (rubrica praedicatorum)
+@Commune/C3:Oratio 3
+
+[Lectio93]
+Vitális et Agrícola ejus dóminus, in persecutióne Diocletiáni et Maximiáni, Bonóniæ ob Jesu Christi prædicatiónem comprehénsi sunt. Cumque Vitális, quo magis précibus et minis tentarétur ut senténtiam mutáret, eo magis se Christi cultórem ac servum profiterétur; vário tormentórum génere cruciátus, constánter ómnia pérferens, in oratióne spíritum Deo réddidit. Agrícola vero, cum ejus supplícium dilátum esset, si forte, torméntis servi permótus, Christo vellet renuntiáre, ejus exémplo magis confirmátus est. Ítaque, cruci affíxus, Vitáli servo consors et cosius fuit nóbilis martýrii. Eórum córpora, ad Judæórum sepúlcra cum essent humáta, a sancto Ambrósio invénta, in sacrum celebremque locum transláta sunt.
+&teDeum

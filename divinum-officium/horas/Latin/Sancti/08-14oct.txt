@@ -1,0 +1,47 @@
+[Officium]
+Quinta die infra Octavam S. Laurentii Martyris
+
+[Rank]
+;;Semiduplex;;2;;vide Sancti/08-10
+
+[Rule]
+vide Sancti/08-10;
+9 lectiones
+
+[Lectio4]
+Sermo sancti Máximi Epíscopi
+!Homilia 1 de S. Laurentio
+Sanctum est, fratres, ac Deo plácitum, ut natálem beáti Lauréntii præcípua devotióne venerémur: cujus radiántibus flammis victrix in hunc quoque diem toto orbe Christi corúscat Ecclésia. Qui cum in sede gloriosíssimi Patriárchæ diaconátus fungerétur offício, puritáte innocéntis vitæ, fortissimæque mortis triúmpho, apostólico se consórtio copulávit. Nec immérito eum Apostolórum supparem prædicámus, cui et cástitas ánimi levíticum ministérium dedit, et plenitúdo fídei martýrii contulit dignitátem.
+
+[Responsory4]
+@Sancti/08-10:Responsory4
+
+[Lectio5]
+Quem venerábilis Xystus, Románæ urbis Antístes, cum impietátem sæviéntis mundi per torménta superáret, et regnis esset cæléstibus jam vicínus, videretque eum patérna de morte tristíssimum, ita illum spíritu præsciéntiæ compellasse narrátur: Noli fili mœstus esse: post tríduum me sequéris. Unde appáret, caríssimi, beátum Lauréntium non de sacerdótis sui victória habuísse tristítiam, sed doluísse, quia non étiam ipse mundum cum suo páriter sacerdóte vincébat. Noli, inquit, fili mœstus esse: post tríduum me sequéris. Hoc est, Noli tristis esse, velut apud sǽculum derelíctus: nam nec te fides vítaque tua tali morte privábit.
+
+[Responsory5]
+@Sancti/08-10:Responsory5
+
+[Lectio6]
+Ergo ut cómperit ore sacerdótis et mártyris, se quoque omnímodis assuméndum, congregátis ínopum turbis, ecclesiásticum censum religiósa liberalitáte divísit. Quam profúndum spiritális viri, et quam cæléste consílium, ut et egénis consúleret, et multitúdine consuménte quæ déderat, inveníri non possit, quod ráperet persecútor: illam nimírum secútus senténtiam: Dispérsit, dedit paupéribus; justítia ejus manet in ætérnum.
+
+[Responsory6]
+@Sancti/08-10:Responsory6
+
+[Lectio7]
+Léctio sancti Evangélii secúndum Joánnem
+!Joannes 12:25-27
+In illo témpore: Dixit Jesus discípulis suis: Amen, amen dico vobis, nisi granum fruménti cadens in terram, mórtuum fúerit, ipsum solum manet. Et réliqua.
+_
+Homilía sancti Joánnis Chrysóstomi
+!Homilia 65. in Joánnem, post med.
+Talem, de resurrectióne dísputans, ratiónem Paulus étiam áttulit. Quam ígitur habébunt excusatiónem qui resurrectiónem non credunt, cum in semínibus et in plantis quotídie hoc videámus, ac étiam in nostro génere? Primum enim corrúmpi semen opórtet, inde fíeri generatiónem. Omníno autem, cum Deus áliquid facit, nulla opus est ratióne. Quómodo nos ex níhilo fecit? Hoc ad Christiános dico, qui se dicunt crédere Scriptúris.
+
+[Responsory7]
+@Sancti/08-10:Responsory7
+
+[Lectio8]
+Ego autem et áliud dicam ex humánis ratiónibus. Álii malítiam, álii virtútem sectántur: sed malítiæ sectatórum multi felíciter in últimam pervenérunt senectútem, virtútis autem contra. Quómodo ergo pro méritis unusquísque accípiet? quando? Certe, ínquiunt; sed córpora non resúrgent. Nonne áudiunt Paulum dicéntem: Opórtet autem corruptíbile hoc indúere incorruptiónem? Neque ánimam intélligit, quippe quæ non corrúmpitur: et resurréctio de mórtuo dícitur: Cécidit autem corpus.
+
+[Responsory8]
+@Sancti/08-10:Responsory8

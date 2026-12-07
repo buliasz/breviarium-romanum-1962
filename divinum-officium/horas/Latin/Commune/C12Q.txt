@@ -1,0 +1,15 @@
+@Commune/C12
+
+[Officium]
+Officium Parvum Beatæ Mariæ Virginis tempore Septuagesimæ usque Sabbato Sancto
+
+[Rank]
+;;Simplex;;1
+
+[Rule]
+Ave only
+Doxology=Nat
+Omit Suffragium
+Special Benedictio
+Votive nocturn
+no Te Deum

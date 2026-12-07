@@ -1,0 +1,13 @@
+@Tempora/Adv3-6
+
+[Lectio1]
+@Tempora/Adv3-6::s/$/~/
+@Tempora/Adv3-6:Lectio2:s/ Apte .*//
+
+[Lectio2]
+@Tempora/Adv3-6::s/.*Apte/Apte/ s/.$/:~/
+@Tempora/Adv3-6:Lectio3:s/Notándum.*//
+
+[Lectio3]
+@Tempora/Adv3-6::s/.*Notándum/Notándum/ s/$/~/
+Ut quia ejus sermo præcurrébat præséntiam Redemptóris, ipsum quoque ejus baptísma præcedendo fíeret umbra veritátis. Séquitur: Sicut scriptum est in libro sermónum Isaíæ prophétæ: Vox clamántis in desérto, Paráte viam Dómini, rectas fácite sémitas ejus. Idem vero Joánnes Baptísta requisítus quis esset, respóndit, dicens: Ego vox clamántis in desérto. Qui, sicut ante per nos dictum est, ídeo vox a prophéta vocátus est, quia verbum præíbat. Quid autem clamáret aperítur cum súbditur: Paráte viam Dómini, rectas fácite sémitas ejus. Omnis qui fidem rectam et bona ópera prǽdicat, quid áliud quam veniénti Dómino ad corda audiéntium viam parat?

@@ -1,0 +1,23 @@
+[Officium]
+S. Julii I Papæ et Confessoris
+
+[Rank]
+;;Duplex;;3;;vide C4b
+
+[Rule]
+vide C4b;
+9 lectiones
+
+[Name]
+Júlii
+(sed communi Summorum Pontificum)
+Júlium
+
+[Lectio4]
+Julius Románus Rústici fílius, post beátum Marcum ad summum pontificátum evéctus, vitæ sanctitáte et stúdio asseréndæ fídei christiánæ insígniter elúxit. Grassabátur per Oriéntem ariánæ hærésis impíetas, multíque sanctíssimi epíscopi e suis sédibus exsuláre cogebántur, quos ille, præsértim sanctum Athanásium, humaníssime excépit, et constantíssime contra adversários deféndit. Tyriam et Antiochénam sýnodum, ut Nicǽnam abolérent fidem, ab Ariánis coactam condemnávit, et Romæ duo concília convocávit, in quibus éxsulum episcopórum querdlas excépit, et innocéntiam declarávit.
+
+[Lectio5]
+Constánti Augústo religiosíssimo príncipi, per Occidéntem imperánti, auctor fuit, ut Constántium fratrem Arianarum fautórem, in Oriénte regndntem, précibus et minis ad revocándum ab exsílio Athanásium permovéret. Dolósam fídei fórmulam ab Eusebianis, Aríi sectatóribus, in secúnda sýnodo Antiochena concéptam rejécit, et magnum Sardicense concílium ex Occidéntis et Oriéntis epíscopis indíxit, missisque legátis, multa ibídem pro fide cathólica et disciplína ecclesiástica restitudnda utíliter constítuit.
+
+[Lectio6]
+Præter hæc, basílicas duas in Urbe exstrúxit, sacrísque pictúris exornávit, unam juxta Forum Románum, álteram in via Flamínia. Tria ædificávit cœmetéria, unum in eádem via Flamínia, álterum in via Aurélia, tértium in Portuénsi. Constítuit ne sacérdos álibi quam apud júdicem ecclesiásticum causam díceret, jussítque ut ómnia ad rem ecclesiásticam spectántia per protonotarium conficeréntur instruménta. Tribus ordinatiónibus mense Decémbri creávit diáconos tres, presbýteros decem et octo, epíscopos novem. Postquam Dei Ecclésiam sanctíssime rexísset annis quíndecim, ménsibus quinque, diébus septémdecim, prídie Idus Aprílis felíciter migrávit ad Dóminum, sepúltus in cœmetério Calepódii. Inde translátæ relíquiæ ad ecclésiam sanctæ Maríæ trans Tíberim ab ipso amplificátam, sub altári majóri honorífice recónditæ sunt.

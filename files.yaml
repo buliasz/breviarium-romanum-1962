@@ -1,0 +1,22 @@
+# Which files of Divinum Officium are copied into divinum-officium/, and their sources.
+# `from` is a path in the Divinum Officium repository (glob, **/* for a whole directory);
+# `to` is the target directory under divinum-officium/. A translation whose licence is not certain
+# is not listed (see NOTICE).
+- from: web/www/horas/Latin/Tempora/**/*
+  to: horas/Latin/Tempora
+  sources: [breviarium-romanum-latin, divinum-officium]
+- from: web/www/horas/Latin/Sancti/**/*
+  to: horas/Latin/Sancti
+  sources: [breviarium-romanum-latin, divinum-officium]
+- from: web/www/horas/Latin/Commune/**/*
+  to: horas/Latin/Commune
+  sources: [breviarium-romanum-latin, divinum-officium]
+- from: web/www/horas/Latin/Psalterium/**/*
+  to: horas/Latin/Psalterium
+  sources: [breviarium-romanum-latin, divinum-officium]
+- from: web/www/horas/Ordinarium/**/*
+  to: horas/Ordinarium
+  sources: [breviarium-romanum-latin, divinum-officium]
+- from: web/www/Tabulae/**/*
+  to: Tabulae
+  sources: [divinum-officium]

@@ -1,0 +1,129 @@
+[Rank]
+Conceptione Beatæ Mariæ Virginis;;Duplex;;3;;vide C11
+
+[Rule]
+ex C11;
+9 lectiones
+Psalmi Dominica
+Antiphonas horas
+Doxology=Nat
+Ant Matutinum 12 special
+
+[Ant Vespera]
+Concéptio gloriósæ Vírginis Maríæ * ex sémine Ábrahæ, ortæ de tribu Juda, clara ex stirpe David.;;109
+Concéptio est hódie * sanctæ Maríæ Vírginis cujus vita ínclyta cunctas illústrat ecclésias.;;112
+Regáli ex progénie * María exórta refúlget: cujus précibus nos adjuvári mente et spíritu devotíssime póscimus.;;121
+Corde et ánimo * Christo canámus glóriam in hac sacra solemnitáte præcélsæ Genitrícis Dei Maríæ.;;126
+Cum jucunditáte * Conceptiónem beátæ Maríæ celebrémus, ut ipsa pro nobis intercédat ad Dóminum Jesum Christum.;;147
+
+[Versum 1]
+V. Concéptio est hódie sanctæ Maríæ Vírginis.
+R. Cujus vita ínclyta cunctas illústrat ecclésias.
+
+[Ant 1]
+@Sancti/09-08
+
+[Oratio]
+Fámulis tuis, quǽsumus Dómine, cæléstis grátiæ munus impertíre: ut quibus beátæ Vírginis partus éxstitit salútis exórdium, Conceptiónis ejus votíva solémnitas pacis tríbuat increméntum.
+$Per Dominum
+
+[Invit]
+Conceptiónem Vírginis Maríæ celebrémus: * Christum ejus Fílium adorémus Dóminum.
+
+[Ant Matutinum 12]
+@Sancti/03-25
+
+[Lectio1]
+!Sir 24:5-13
+5 Ego ex ore Altíssimi prodívi, primogénita ante omnem creatúram.
+6 Ego feci in cælis ut orirétur lumen indefíciens, et sicut nébula texi omnem terram.
+7 Ego in altíssimis habitávi, et thronus meus in colúmna nubis.
+8 Gyrum cæli circuívi sola, et profúndum abýssi penetrávi: in flúctibus maris ambulávi.
+9 Et in omni terra steti: et in omni pópulo, 
+10 et in omni gente primátum hábui:
+11 et ómnium excelléntium et humílium corda virtúte calcávi. Et in his ómnibus réquiem quæsívi, et in hereditáte Dómini morábor.
+12 Tunc præcépit, et dixit mihi Creátor ómnium: et qui creávit me, requiévit in tabernáculo meo.
+13 Et dixit mihi: In Jacob inhábita, et in Israël hereditáre, et in eléctis meis mitte radíces.
+
+[Responsory1]
+@Sancti/12-25
+
+[Lectio2]
+!Sir 24:14-21
+14 Ab inítio et ante sǽcula creáta sum, et usque ad futúrum sǽculum non désinam: et in habitatióne sancta coram ipso ministrávi.
+15 Et sic in Sion firmáta sum, et in civitáte sanctificáta simíliter requiévi, et in Jerúsalem potéstas mea.
+16 Et radicávi in pópulo honorificáto, et in parte Dei mei heréditas illíus, et in plenitúdine sanctórum deténtio mea.
+17 Quasi cedrus exaltáta sum in Líbano, et quasi cypréssus in monte Sion:
+18 quasi palma exaltáta sum in Cades, et quasi plantátio rosæ in Jéricho:
+19 quasi olíva speciósa in campis, et quasi plátanus exaltáta sum juxta aquam in platéis.
+20 Sicut cinnamómum et bálsamum aromatízans odórem dedi; quasi myrrha elécta dedi suavitátem odóris:
+21 et quasi storax, et gálbanus, et úngula, et gutta, et quasi Líbanus non incísus vaporávi habitatiónem meam, et quasi bálsamum non mistum odor meus.
+
+[Responsory2]
+@Sancti/12-25
+
+[Lectio3]
+!Sir 24:22-31
+22 Ego quasi terebínthus exténdi ramos meos, et rami mei honóris et grátiæ.
+23 Ego quasi vitis fructificávi suavitátem odóris: et flores mei fructus honóris et honestátis.
+24 Ego mater pulchræ dilectiónis, et timóris, et agnitiónis, et sanctæ spei.
+25 In me grátia omnis viæ et veritátis: in me omnis spes vitæ et virtútis.
+26 Transíte ad me, omnes qui concupíscitis me, et a generatiónibus meis implémini:
+27 spíritus enim meus super mel dulcis, et heréditas mea super mel et favum.
+28 Memória mea in generatióne sæculórum.
+29 Qui edunt me, adhuc esúrient, et qui bibunt me, adhuc sítient.
+30 Qui audit me non confundétur, et qui operántur in me non peccábunt:
+31 qui elúcidant me, vitam ætérnam habébunt.
+
+[Responsory3]
+@Sancti/12-25
+
+[Lectio4]
+Sermo sancti Ambrósii epíscopi
+!Ex libr. de Virginibus. Lectio iii
+Sit vobis tamquam in imágine descrípta virgínitas vítaque beátæ Maríæ, de qua velut spéculo refúlget spécies castitátis, et forma virtútis. Hinc sumátis licet exémpla vivéndi, ubi tamquam in exemplári magistéria expréssa probitátis, quid corrígere, quid effúgere, quid tenére debeátis, osténdunt. Primus discéndi ardor nobílitas est magístri. Quid nobílius Dei Matre? Quid splendídius ea, quam splendor elegit? Quid cástius ea, quæ corpus sine córporis contagióne generávit? 
+
+[Responsory4]
+@Sancti/12-25
+
+[Lectio5]
+Nam de céteris ejus virtútibus quid loquar? Virgo erat non solum córpore sed étiam mente, quæ nullo doli ámbitu sincérum adulteráret afféctum. Corde húmilis, verbis gravis, ánimi prudens, loquéndi parcior, legéndi studiósior; non in incérto divitiárum, sed in prece páuperis spem repónens. Inténta óperi, verecúnda sermóne, árbitrum mentis sólita non hóminem, sed Deum quǽrere. Non lǽdere reos, bene velle ómnibus, assúrgere majóribus natu, æquálibus non invidére, fúgere jactántiam, ratiónem sequi, amáre virtútem.
+
+[Responsory5]
+@Sancti/12-25
+
+[Lectio6]
+Quando ista vel vultu læsit paréntes? Quando dissénsit a propínquis? Quando fastidívit húmilem? Quando derísit débilem? Quando vitávit ínopem? Eos solos sólita cœtus virórum invísere, quos misericórdia non erubésceret, neque præteríret verecúndia: nihil torvum in óculis, nihil in verbis procax, nihil in actu inverecúndum. Non gestus fractior, non incéssus solútior, non vox petulantior: ut ipsa córporis spécies simulácrum fúerit mentis, figúra probitátis. 
+
+[Responsory6]
+@Sancti/12-25
+
+[Lectio7]
+@Sancti/09-08
+
+[Responsory7]
+@Sancti/07-02
+
+[Lectio8]
+@Sancti/09-08
+
+[Responsory8]
+@Sancti/07-02
+
+[Lectio9]
+@Sancti/09-08
+
+[Ant Laudes]
+@:Ant Vespera:s/;;.*//g
+
+[Versum 2]
+@:Versum 1
+
+[Ant 2]
+Conceptiónem hodiérnam * perpétuæ Vírginis Genitrícis Dei Maríæ solémniter celebrémus, qua celsitúdo throni procéssit, allelúja.
+
+[Versum 3]
+@:Versum 1
+
+[Ant 3]
+Concéptio tua, * Dei Génitrix Virgo, gáudium annuntiávit univérso mundo: ex te enim ortus est sol justítiæ, Christus Deus noster: qui solvens maledictiónem, dedit benedictiónem, et confúndens mortem, donávit nobis vitam sempitérnam.

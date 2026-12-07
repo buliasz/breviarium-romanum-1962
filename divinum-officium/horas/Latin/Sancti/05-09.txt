@@ -1,0 +1,33 @@
+[Officium]
+S. Gregorii Nazianzeni Episcopi Confessoris et Ecclesiæ Doctoris
+(sed rubrica tridentina)
+S. Gregorii Nazianzeni Episcopi Confessoris
+
+[Rank]
+;;Duplex;;3;;vide C4a
+(sed rubrica tridentina)
+;;Duplex;;3;;vide C4
+
+[Rule]
+vide C4a;
+9 lectiones
+
+[Comment]
+Pio PP. V, anno 1568, Doctor universalis Ecclesiæ declaratus est
+
+[Name]
+Gregórium
+Ant=Gregóri
+
+[Lectio4]
+Gregórius, nóbilis Cáppadox, ex singulári divinárum Litterárum sciéntia Theólogi cognómen consecútus, Naziánzi in Cappadócia natus, Athénis in omni disciplinárum génere una cum sancto Basilío erudítus, ad stúdia sacrárum Litterárum se convértit; in quibus se in cœnóbio per áliquot annos exercuérunt, illárum senténtiam non ex próprio ingénio, sed ex majórum ratióne et auctoritáte interpretántes. Qui cum doctrína et vitæ sanctitáte florérent, vocáti ad munus prædicándæ evangélicæ veritátis, plúrimos Jesu Christo fílios peperérunt.
+
+[Lectio5]
+Gregórius ígitur, aliquándo domum revérsus, primum Sasimórum epíscopus creátus est, deínde Nazianzénam ecclésiam administrávit. Tum Constantinópolim ad eam regéndam ecclésiam accersítus, cum civitátem hǽresum purgátam erróribus ad cathólicam fidem reduxísset, quod ei summum ómnium amórem conciliáre debébat, multórum parávit invídiam. Ítaque, cum inter epíscopos magna proptérea esset facta sedítio, sponte cedens episcopátu, illud prophétæ dictum usurpávit: Si propter me commóta est ista tempéstas, dejicite me in mare, ut vos jactári desinátis. Quare Naziánzum revérsus, cum illi ecclésiæ Eulálium præficiéndum curásset, totum se ad contemplatiónem et scriptiónem divinárum rerum cóntulit.
+
+[Lectio6]
+Scripsit autem multa, et solúta oratióne et vérsibus, mirábili pietáte et eloquéntia; quibus doctórum hóminum sanctorúmque judício id assecútus est, ut nihil in illis, nisi ex veræ pietátis et cathólicæ religiónis régula, reperiátur, nemo quidquam jure vocáre possit in dúbium. Consubstantialitátis Fílii fuit acérrimus propugnátor. Ut autem vitæ laude nemo ei præpósitus est; sic et oratiónis gravitáte omnes fácile superávit. In iis scribéndi ac legéndi stúdiis ruri vitam mónachi exércens, imperatóre Theodósio ad cæléstem vitam sénio conféctus migrávit.
+
+[Lectio94]
+Gregórius Nazianzénus, nóbilis Cáppadox, ob singulárem divinárum Litterárum sciéntiam, Theólogi cognómen consecútus, Athénis in omni disciplinárum génere una cum sancto Basilío erudítus, ad stúdia sacrárum Litterárum se convértit. Primum Sasimórum epíscopus creátus est, deínde Nazianzénam ecclésiam administrávit. Tum Constantinópolim ad eam regéndam ecclésiam accersítus, cum civitátem erróribus hǽresum purgátam, ad cathólicam fidem reduxísset, quod ei ómnium amórem conciliáre debébat, multórum parávit invídiam. Ítaque, cum inter epíscopos magna proptérea esset facta sedítio, sponte cedens episcopátu, illud prophétæ dictum usurpávit: Si propter me commóta est ista tempéstas, deícite me in mare, ut vos jactári desinátis. Naziánzum revérsus, cum illi ecclésiæ Eulálium præficiéndum curásset, se totum ad oratiónem et stúdium rerum divinárum cóntulit. Egrégie multa scripsit solúta oratióne ac vérsibus, et consubstantialitátis Fílii fuit acérrimus propugnátor. Imperatóre Theodósio, ad cæléstem vitam sénio conféctus migrávit.
+&teDeum

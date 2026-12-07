@@ -1,0 +1,21 @@
+[Officium]
+S. Evaristi Papæ et Martyris
+
+[Rank]
+;;Simplex;;1.2;;vide C2b
+(sed rubrica 1960)
+;;Simplex;;1.1;;vide C2b
+(sed rubrica cisterciensis)
+;;Commemoratio;;1;;vide C2b
+
+[Rule]
+vide C2b;
+
+[Name]
+Evarísti
+(sed communi Summorum Pontificum)
+Evarístum
+
+[Lectio93]
+Evarístus, Græcus, ex Judǽo patre, Trajáno imperatóre, pontificátum gessit. Qui ecclesiárum títulos urbis Romæ presbýteris divísit, et ordinávit ut septem diáconi epíscopum custodírent dum evangélicæ prædicatiónis offício fungerétur. Idem constítuit, ex traditióne apostólica, ut matrimónium públice celebrétur et sacerdótis benedíctio adhibeátur. Prǽfuit Ecclésiæ annos novem, menses tres, presbýteris decem et septem, diáconis duóbus, epíscopis quíndecim, quater mense Decémbri, ordinátis. Martýrio coronátus, prope sepúlcrum Príncipis Apostolórum in Vaticáno sepúltus est séptimo Kaléndas Novémbris.
+&teDeum

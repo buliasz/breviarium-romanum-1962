@@ -1,0 +1,136 @@
+[Officium]
+Dominica Infra Octavam Nativitatis
+
+[Rank]
+;;Semiduplex;;5;;ex Sancti/12-25
+
+[Rank] (rubrica 196)
+;;Semiduplex;;5.4;;ex Sancti/12-25
+
+[Rank] (rubrica tridentina)
+;;Semiduplex;;2.93;;ex Sancti/12-25
+
+[Rule]
+9 lectiones
+ex Sancti/12-25 
+Psalmi Dominica
+Lectio1 OctNat
+
+[Ant Vespera]
+@Sancti/12-25:Ant Vespera 3
+
+[Responsory Vespera 1]
+@Sancti/12-25:Responsory Breve Tertia
+
+[Versum 1]
+V. Verbum caro factum est, allelúja.
+R. Et habitávit in nobis, allelúja.
+
+[Versum 1] (rubrica cisterciensis)
+V. Notum fecit Dóminus.
+R. Salutáre suum.
+
+[Ant 1]
+Dum médium siléntium * tenérent ómnia, et nox in suo cursu médium iter perágeret, omnípotens Sermo tuus, Dómine, a regálibus sédibus venit, allelúja.
+
+[Oratio]
+Omnípotens sempitérne Deus, dírige actus nostros in beneplácito tuo: ut in nómine dilécti Fílii tui mereámur bonis opéribus abundáre:
+$Qui tecum
+
+[Commemoratio] (rubrica divino aut rubrica altovadensis)
+@Sancti/12-25:Octava
+
+[Commemoratio] (rubrica tridentina nisi rubrica altovadensis)
+@Sancti/12-25:Octava
+@Sancti/12-26:Octava
+@Sancti/12-27:Octava
+@Sancti/12-28:Octava
+
+[Responsory3](rubrica 1960)
+@Sancti/12-25:Responsory3
+
+[Lectio4]
+Sermo sancti Leónis Papæ
+!Sermo 9 de Nativ. Dom.
+Excédit quidem, dilectíssimi, multúmque superéminet humáni elóquii facultátem divíni óperis magnitúdo: et inde óritur difficúltas fandi, unde adest rátio non tacéndi. Quia in Christo Jesu Fílio Dei non solum ad divínam esséntiam, sed étiam ad humánam spectat natúram quod dictum est per prophétam: Generatiónem ejus quis enarrábit? Utrámque enim substántiam in unam convenísse persónam, nisi fides credat, sermo non éxplicat. Et ídeo numquam matéria déficit laudis, quia numquam súfficit cópia laudatóris.
+
+[Responsory4]
+@Sancti/12-25:Responsory5
+
+[Lectio5]
+Gaudeámus ígitur, quod ad eloquéndum tantæ misericórdiæ sacraméntum ímpares sumus; et cum salútis nostræ altitúdinem prómere non valeámus, sentiámus nobis bonum esse, quod víncimur. Nemo enim ad cognitiónem veritátis magis propínquat, quam qui intélligit in rebus divínis, étiam si multum profíciat, semper sibi superésse quod quærat. Nam qui se ad id, in quod tendit, pervenísse præsúmit, non quæsíta réperit, sed in inquisitióne déficit.
+
+[Responsory5]
+@Sancti/12-25:Responsory6
+
+[Lectio6]
+Ne autem infirmitátis nostræ perturbemur angústiis, evangélicæ nos et prophéticæ ádjuvant voces; quibus ita accéndimur, et docémur, ut nos nativitátem Dómini, qua Verbum caro factum est, non tam prætéritam recólere, quam præséntem videámur inspícere. Quod enim pastóribus pro gregum suórum custódia vigilántibus nuntiávit Ángelus, étiam nostrum implévit audítum: et ídeo Domínicis óvibus prǽsumus, quia verba divínitus édita cordis aure servámus: tamquam et in hodiérna festivitáte dicátur: Evangelízo vobis gáudium magnum, quod erit omni pópulo, quia natus est vobis hódie Salvátor, qui est Christus Dóminus, in civitáte David.
+
+[Responsory6]
+@Sancti/12-25:Responsory7
+
+[Lectio7]
+Léctio sancti Evangélii secúndum Lucam
+!Luc 2:33-40
+In illo témpore: Erat Joseph, et María mater Jesu, mirántes super his, quæ dicebántur de illo. Et réliqua.
+_
+Homilía sancti Ambrósii Epíscopi
+!Lib. 2 in cap. 2 Lucæ, prope finem
+Vides úberem in omnes grátiam, Dómini generatióne diffúsam, et prophetíam incrédulis negátam esse, non justis. Ecce et Símeon prophétat, in ruínam et resurrectiónem plurimórum venísse Dóminum Jesum Christum, ut justórum, iniquorúmque mérita discérnat; et pro nostrórum qualitáte factórum, judex verus et justus aut supplícia decérnat, aut prǽmia.
+
+[Responsory7]
+@Sancti/12-25:Responsory8
+
+[Lectio8]
+Et tuam ipsíus ánimam pertransíbit gládius. Nec líttera, nec história docet, ex hac vita Maríam corporális necis passióne migrásse. Non enim ánima, sed corpus materiáli gládio transverberátur. Et ídeo prudéntiam Maríæ haud ignáram mystérii cæléstis osténdit. Vivum enim verbum Dei, et válidum, et acútius omni gládio acutíssimo, pénetrans usque ad divisiónem ánimæ et spíritus, ártuum quoque et medullárum, cogitatiónes cordis et secréta scrutátur animórum, quia nuda et apérta sunt ómnia Dei Fílio, quem consciéntiæ secréta non fallunt.
+
+[Responsory8]
+R. O Regem cæli, cui tália famulántur obséquia: stábulo pónitur, qui cóntinet mundum: 
+* Jacet in præsépio, et in cælis regnat.
+V. Natus est nobis hódie Salvátor, qui est Christus Dóminus, in civitáte David.
+R. Jacet in præsépio, et in cælis regnat.
+&Gloria
+R. Jacet in præsépio, et in cælis regnat.
+
+[Lectio9]
+Prophetávit ítaque Símeon, prophetáverat virgo, prophetáverat copuláta conjúgio; prophétare débuit étiam vídua, ne qua aut proféssio deésset, aut sexus. Et ídeo Anna et stipéndiis viduitátis, et móribus talis indúcitur, ut digna plane fuísse credátur, quæ Redemptórem ómnium venísse nuntiáret. Cujus mérita cum álibi descripsérimus, cum víduas hortarémur, hoc loco, quóniam ad ália properámus, non putámus iteránda.
+&teDeum
+
+[Capitulum Laudes]
+!Gal 4:1-2
+v. Fratres: Quanto témpore heres párvulus est, nihil differt a servo, cum sit dóminus ómnium: sed sub tutóribus et actóribus est usque ad præfinítum tempus a patre.
+$Deo gratias
+
+[Versum 2]
+@:Versum 1
+
+[Ant 2]
+@:Ant 1
+
+[Lectio Prima]
+!Gal 4:7
+v. Ítaque jam non est servus, sed fílius: quod si fílius, et hæres per Deum.
+
+[Capitulum Sexta] (nisi rubrica praedicatorum)
+!Gal 4:4-5
+v. At ubi venit plenitúdo témporis, misit Deus Fílium suum factum ex mulíere, factum sub lege, ut eos, qui sub lege erant, redímeret, ut adoptiónem filiórum reciperémus.
+$Deo gratias
+
+[Capitulum Nona] (nisi rubrica praedicatorum)
+@:Lectio Prima
+$Deo gratias
+
+[Versum 3]
+@:Versum 1
+
+[Ant 3]
+Puer Jesus * proficiébat ætáte et sapiéntia coram Deo et homínibus.
+
+[Commemoratio 3] (rubrica divino aut rubrica altovadensis)
+@Sancti/12-25:Octava
+
+[Commemoratio 3] (rubrica tridentina nisi rubrica altovadensis)
+@Sancti/12-25:Octava
+@Sancti/12-26:Octava
+@Sancti/12-27:Octava
+@Sancti/12-28:Octava

@@ -1,0 +1,16 @@
+[Officium]
+Ss. Tryphonis, Respicii, et Nymphæ Virg., Martyrum
+
+[Rank]
+;;Simplex;;1.1;;vide C3a
+
+[Rule]
+vide C3a;
+
+[Oratio]
+Fac nos, quǽsumus, Dómine, sanctórum Mártyrum tuórum Tryphónis, Respícii et Nymphæ semper festa sectári: quorum suffrágiis, protectiónis tuæ dona sentiámus.
+$Per Dominum
+
+[Lectio93]
+Tryphon, Décio imperatóre, cum Jesu Christi fidem prǽdicans, omnes ad ejus cultum perdúcere conarétur, a Décii satellítibus comprehénsus, primum equúleo torquétur et úngulis férreis excarnificátur; deínde, sublímibus pédibus candéntibus clavis confíxus, fústibus cǽditur, et, admótis fácibus ardéntibus, adúritur. Quæ cum ómnia fórtiter feréntem vidísset Respicius tribúnus, ad Christi Dómini fidem convérsus, statim se christiánum esse palam proféssus est. Qui, várie cruciátus, una cum Tryphone rápitur ad Jovis simulácrum; quæ státua, Tryphone oránte, cóncidit. Quare plumbátis crudelíssime contúsi, nobilíssimum martýrium consecúti sunt quarto Idus Novémbris. Eódem die virgo quædam, cui nomen Nympha, cum Jesum Christum verum esse Deum clara voce testarétur, martýrii palmam ad virginitátis corónam adjúnxit.
+&teDeum

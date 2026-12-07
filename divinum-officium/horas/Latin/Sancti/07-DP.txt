@@ -1,0 +1,15 @@
+@Sancti/07-01
+
+[Lectio4]
+@Sancti/07-01::s/Vis/Vultis/
+
+[Lectio5 finem]
+Mórtuo enim, ait, Jesu, et adhuc in cruce pendénte, approximat miles, latus láncea perciissit, et exínde aqua fluxit, et sanguis. Unum baptísmatis sýmbolum, áliud sacraménti. Ídeo non ait: Éxiit sanguis et aqua; sed éxiit aqua primum et sanguis, quia primum baptísmate diliiimur, et póstea mystério dedicamur.
+
+[Lectio5]
+@Sancti/07-01::s/Latus miles.*// s/$/~/
+@:Lectio5 finem
+
+[Lectio6]
+@Sancti/07-01:Lectio5:s/.*(Latus)/$1/ s/$/~/
+@Sancti/07-01::s/Recurrénte.*//

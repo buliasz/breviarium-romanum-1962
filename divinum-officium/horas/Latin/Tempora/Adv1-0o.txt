@@ -1,0 +1,41 @@
+@Tempora/Adv1-0
+
+[Lectio1]
+@Tempora/Adv1-0::s/-3/-4/
+@Tempora/Adv1-0:Lectio2:2
+
+[Lectio2]
+@Tempora/Adv1-0:Lectio2:1 s/4-6/5-9/
+@Tempora/Adv1-0:Lectio2:3-4
+@Tempora/Adv1-0:Lectio3:2-4
+
+[Lectio3]
+!Isa 1:10-15
+10 Audíte verbum Dómini príncipes Sodomórum: percípite áuribus legem Dei nostri pópulus Gomórrhæ.
+11 Quo mihi multitúdinem victimárum vestrárum? dicit Dóminus. Plenus sum: holocáusta aríetum, et ádipem pínguium, et sánguinem vitulórum, et agnórum, et hircórum nólui,
+12 cum venirétis ante conspéctum meum, quis quæsívit hæc de mánibus vestris, ut ambularétis in átriis meis?
+13 Ne offerátis ultra sacrifícium frustra: incénsum abominátio est mihi: Neoméniam et sábbatum, et festivitátes álias non feram. Iníqui sunt cœtus vestri,
+14 caléndas vestras, et solemnitátes vestras odívit ánima mea: facta sunt mihi molésta: laborávi sústinens.
+15 Et cum extendéritis manus vestras, avértam óculos meos a vobis, et cum multiplicavéritis oratiónem, non exáudiam: manus enim vestræ sánguine plenæ sunt.
+
+[Lectio4]
+@Tempora/Adv1-0::s/$/~/
+@Tempora/Adv1-0:Lectio5
+
+[Lectio5]
+@Tempora/Adv1-0:Lectio6:s/$/~/
+Quod si in hac vita diffícile est continuári, potest tamen frequénter assúmi; ut sǽpius ac diútius spiritálibus pótius quam carnálibus occupémur. Et cum melióribus curis majóres impéndimus moras, ad incorruptíbiles divítias étiam temporáles tránseunt actiónes.
+
+[Lectio6]
+Cum ergo univérsa vítia per continéntiam destruántur, et quidquid avarítia sitit, quidquid supérbia ambit, quidquid luxúria concupíscit, hujus virtútis soliditáte superétur; quis non intélligat quantum nobis præsídii per jejúnia conferátur? in quibus indícitur, ut non solum a cibis, sed étiam ab ómnibus carnálibus desidériis temperétur. Alióqui supérfluum est suscípere esúriem, et iníquam non depónere voluntátem; recíso afflígi cibo, et a concépto non resilíre peccáto. Carnále est, non spiritále jejúnium, ubi soli córpori non párcitur, et in iis quæ ómnibus delíciis nocentiora sunt, permanetur. 
+
+[Lectio7]
+@Tempora/Adv1-0::s/$/~/
+@Tempora/Adv1-0:Lectio8
+
+[Lectio8]
+@Tempora/Adv1-0:Lectio9:s/$/~/
+Quamvis priúsquam Itália gentíli gládio feriénda traderétur, igneas in coelo ácies vídimus, ipsum qui póstea humáni géneris fusus est sánguinem coruscántem. Confúsio autem maris et flúctuum necdum nova exórta est. Sed cum multa prænuntiáta jam compléta sint, dúbium non est quin sequántur étiam pauca quæ restant, quia sequéntium rerum certitúdo est præteritárum exhibítio.
+
+[Lectio9]
+Hæc nos, fratres charíssimi, idcírco dícimus, ut ad cautélæ stúdium vestræ mentes evígilent, ne securitáte tórpeant, ne ignorántia languéscant, sed semper eas et timor sollícitet, et in bono ópere sollicitúdo confírmet, pensántes hoc quod Redemptóris nostri voce subjúngitur: Arescentibus homínibus præ timóre et exspectatióne quæ supervénient univérso orbi. Nam virtútes coelórum movebúntur. Quid étenim Dóminus virtútes coelórum nisi ángelos, archángelos, thronos, dominatiónes, principátus et potestátes appéllat, quæ in advéntu distrícti júdicis nostris tunc óculis visibíliter apparébunt, ut distrícte tunc a nobis éxigant hoc, quod nos modo invisíbilis cónditor æquanímiter portat? Ubi et súbditur: Et tunc vidébunt Fílium hóminis veniéntem in núbibus cum potestáte magna et majestáte. Ac si apérte dicerétur: In potestáte et majestáte visúri sunt quem in humilitáte pósitum audíre noluérunt, ut virtútem ejus tanto tunc distríctius séntiant, quanto nunc cervícem cordis ad ejus patiéntiam non inclínant.

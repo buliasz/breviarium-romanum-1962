@@ -1,0 +1,33 @@
+[Officium]
+B. Innocentius V Papæ et Confessoris
+
+[Rank]
+;;Duplex;;3;;vide C4b
+
+[Rule]
+vide C4b
+9 lectiones
+
+[Name]
+Innocéntium
+
+[Oratio]
+Deus, qui beátum Innocéntium Confessórem atque Pontíficem, sciéntiæ ac prudéntiæ donis decorátum, pacis et unitátis conciliatórem effecísti; ejus intercessióne nobis concéde cœléstia sápere, et ómnia bona concórdi stúdio sectári.
+$Per Dominum
+
+[Lectio4]
+Inocentius, ántea Petrus de Tarentasia dictus, anno supra millésimum círciter bis centésimo vigésimo quinto natus est. Dives æque ac nóbilis et elegantióris formæ a ténera ætáte in Órdine prædicatórum se súaque ómnia Deo mancipávit. Per annos ferme trigínta in cœnóbio Parisiénsi religiósis móribus sacrísque lítteris appríme excúltus, sapiéntiæ ac sanctitátis culmen ascéndit. Ad theológicas disciplínas in Academía Parisiénsi tradéndas, et ad régimen Provínciæ sui Órdinis semel et íterum vocátus egrégius fuit sacræ sciéntiæ Magíster, et prælátus inter fratres acceptíssimus. Ubérrimo animárum fructu pópulos Gálliæ verbi Dei prædicatióne informávit, sibíque haud exíguam dicéndi laudem proméruit. 
+
+[Lectio5]
+A beáto Gregório Décimo Pontífice máximo Ecclésiæ Lugdunénsi regéndæ præpósitus, cleri populíque graves ac diutúrnas contentiónes brevi ac felíciter sedávit. In Senátum Purpuratórum Patrum adscítus ŒEcumenicæ Sýnodo Lugdúni celebrándæ sollícite ómnia dispósuit : tum in ipsa Sýnodo jussu Pontíficis una cum sancto Bona ventúra majóris moménti negótia moderátus est. Ejus præsértim ópera Græcórum conjúnctio cum Latínis probáta est : quærelæ cleri sæculáris contra regulárem sublátæ, et Conclavis statúta ad futúras Romanórum Pontíficum electiónes sancíta.
+
+[Lectio6]
+Arétii beáto Gregório Décimo vita functo, cunctis Cardinálium suffrágiis ad Petri Cáthedram evéctus est. Magnánimi decessóris consília prosecútus, ímpigre stúduit ut Orientáles a jugo infidélium liberáret : Cárolum Sicíliæ regem cum Italicis civitátibus amíce compósuit : Rodulphum imperatórem Ecclésiæ Románæ ditióni ab Alpibus minitántem propulsávit : contra Saracénos, Hispániam invadéntes, celeritáte magna exércitum cruce signatórum instrúxit : normas dedit, quibus religiósa Græcórum cum Latínis reconciliátio perficerétur, a successóribus sédulo reténtas. Hæc tanta operátus brevi quinque ménsium decúrsu, dum majóra adhuc ab eo sperábat Ecclésia, febri Romæ corréptus anno ætátis suæ quinquagésimo primo ad Súperos piíssime evolávit. Multis in vita et post mortem miráculis cláruit. Quamóbrem statim ab éxitu cultus ecclesiásticus beáto Pontífici prǽstitus fuit : quem nunquam intermíssum, ex Sacrórum Rítuum Congregatiónis consúlto, Leo Papa Décimus tértius confirmávit.
+
+[Secreta]
+Præsénti oblatióne, Dómine, atque beáti Innocéntii Pontíficis et Confessóris intercessióne propitiátus, fidélibus tuis pacis et unitátis dona largíre.
+$Per Dominum
+
+[Postcommunio]
+Hujus, Dómine, sacraménti percéptio: beáto Innocéntio Pontífice et Confessóre intercedénte, quǽsumus; ut slútem et pacem in nobis operétur ætérnam.
+$Per Dominum

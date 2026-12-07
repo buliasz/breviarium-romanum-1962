@@ -1,0 +1,235 @@
+[Officium]
+Puritatis Beatæ Mariæ Virginis
+
+[Rank]
+;;Duplex majus;;4;;ex C11
+
+[Rule]
+ex C11;
+9 lectiones
+Psalmi Dominica
+Antiphonas horas
+Doxology=Nat
+Prefatio=Maria
+
+[Ant Vespera]
+Sicut lílium * inter spinas, sic amíca mea inter fílias.;;109
+Diléctus meus mihi, * et ego illi, qui páscitur inter lília.;;112
+Quam pulchra es, * amíca mea, quam pulchra es!;;121
+Una est * colúmba mea, perfécta mea.;;126
+Vidérunt eam * fíliæ Sion, et beatíssimam prædicavérunt.;;147
+
+[Hymnus Vespera]
+@Sancti/12-08:Hymnus Matutinum
+
+[Versum 1]
+V. Cum jucunditáte virgintátem beátæ Maríæ semper Vírginis celebrémus.
+R. Ut ipsa pro nobis intercédat ad Dóminum Jesum Christum.
+
+[Ant 1]
+Nihil inquinátum in eam incúrrit: candor est lucis ætérnæ, et spéculum sine mácula.
+
+[Oratio]
+Da, quǽsumus, omnípotens ætérne Deus: ut puríssimæ Vírginis Maríæ integérrimam Virginitátem festíva celebritáte venerántes; ejus intercessióne, puritátem mentis et córporis consequámur.
+$Per Dominum
+
+[Invit]
+Virginitátem Deíparæ celebrémus: * Christum ejus Fílium adorémus Dóminum.
+
+[Hymnus Matutinum]
+v. O stella Jacob fúlgida,
+O solis instar spléndida
+Auróra, qui nil púrius
+Refúlget inter sídera.
+_
+Stolis amictæ cándidis,
+Tibi catérvæ cdelitum
+Plaudunt, sacræque vírgines
+Laudes perénnes cdncinunt.
+_
+Quin obsequéntes ófferunt
+Ligústra et alba lília;
+Candor sed horum víncitur
+Candóre casti péctoris.
+_
+Nostra Angelórum láudibus
+Abjécta tellus assonans
+Ad astra voces éfferat,
+Et Vírginis præcónia.
+_
+Jesu, tibi sit glória,
+Qui natus es de Vírgine,
+Cum Patre, et almo Spíritu,
+In sempitérna sǽcula.
+Amen.
+
+[Nocturn 1 Versum]
+V. Venérunt mihi ómnia bona páriter cum illa.
+R. Et innumerábilis honéstas per manus illíus.
+
+[Nocturn 2 Versum]
+@Sancti/10-07
+
+[Nocturn 3 Versum]
+V. Invenísti grátiam apud Deum.
+R. Sancta Dei Génitrix, Virgo immaculáta.
+
+[Lectio1]
+@Sancti/07-02::s/-7/-10/ 
+@Sancti/07-02:Lectio2:2-4
+
+[Responsory1]
+R. Diléctus meus mihi, et ego illi, qui páscitur inter lília:
+* Pulchra es amíca mea, suávis et decóra sicut Jerúsalem, terríbilis ut castrórum ácies ordináta. 
+V. Una est colúmba mea, perfécta mea. Vidérunt eam fíliæ Sion, et beatíssimam prædicavérunt.
+R. Pulchra es amíca mea, suávis et decóra sicut Jerúsalem, terríbilis ut castrórum ácies ordináta. 
+
+[Lectio2]
+@Sancti/08-18bmv:Lectio1:s/-4/-7/
+5 Duo úbera tua sicut duo hínnuli, cápreæ gemélli, qui pascúntur in líliis.
+6 Donec aspíret dies, et inclinéntur umbræ, vadam ad montem myrrhæ, et ad collem thuris.
+7 Tota pulchra es amíca mea, et mácula non est in te.
+
+[Responsory2]
+R. Surge, própera amíca mea, colúmba mea, formósa mea, et veni: 
+* Jam hiems tránsiit, imber ábiit et recéssit: fiores apparuérunt in terra nostra. 
+V. Surgam, et circuíbo civitátem: per vicos et platéas quæram quem díligit ánima mea.
+R. Jam hiems tránsiit, imber ábiit et recéssit: fiores apparuérunt in terra nostra. 
+
+[Lectio3]
+@Sancti/08-18bmv:Lectio2:s/7-10/8-12/
+11 Favus distíllans lábia tua sponsa: mel et lac sub lingua tua: et odor vestimentórum tuórum sicut odor thuris.
+12 Hortus conclúsus soror mea sponsa, hortus conclúsus, fons signátus.
+
+[Responsory3]
+R. Adjúro vos fíliæ Jerúsalem, si invenéritis diléctum meum, ut nuntiétis ei quia amóre lángueo.
+* Qualis est diléctus tuus, o pulchérrima mulíerum? 
+V. Diléctus meus cándidus et rubicúndus, eléctus ex míllibus. Talis est diléctus meus: ipse est amícus meus fíliæ Jerúsalem. 
+R. Qualis est diléctus tuus, o pulchérrima mulíerum? 
+&Gloria
+R. Qualis est diléctus tuus, o pulchérrima mulíerum? 
+
+[Lectio4]
+@Sancti/12-08o
+
+[Responsory4]
+R. Beatíssima Virgo María, hortus conclúsus, fons signátus, Regína Angelórum, Dómina mundi,
+* Per quam Deus descéndit in terras, ut hómines ascéndere mereréntur ad coelos. 
+V. Ad te clamámus éxsules fílii Hevæ: recordáre nostri sanctíssima Virgo.
+R. Per quam Deus descéndit in terras, ut hómines ascéndere mereréntur ad coelos. 
+
+[Lectio5]
+@Sancti/12-08o
+
+[Responsory5]
+R. Beáta María tantse éxstitit puritátis, ut Mater Dómini esse mererétur. 
+* Deus quam elégerat creávit: de qua crearétur elegit. 
+V. Ipsa est stella ex Jacob, cujus rádius univérsum orbem illúminat.
+R. Deus quam elégerat creávit: de qua crearétur elegit.
+
+[Lectio6]
+Ex sancto Petro Chrysologo !Serm. 143. Hæc dedit cœlis glóriam, terris Deum, fidem Géntibus, finem vítiis, vitæ órdinem, móribus disciplínam. Grátiam, quam détulit Ángelus, accépit Virgo, salútem sasculis redditúra. Vere benedícta Virgo, quæ et virginitátis póssidet decus, et matris dignitátem: vere benedícta, quæ et supérni concéptus méruit grátiam, et servávit integritátis corónam. Vere benedícta, quaa et divíni gérminis suscépit glóriam, et regína éxstitit totíus castitátis.
+
+[Responsory6]
+R. Quómodo fiet istud, quóniam virum non cognósco? Spíritus sanctus supervéniet in te,
+† Et virtus Altíssimi obumbrábit tibi: ideóque
+* Quod nascétur ex te Sanctum, vocábitur Fílius Dei. 
+V. Dixit autem María: Ecce ancílla Dómini, fiat mihi secúndum verbum tuum.
+R. Et virtus Altíssimi obumbrábit tibi: ideóque
+&Gloria
+R. Quod nascétur ex te Sanctum, vocábitur Fílius Dei. 
+
+[Lectio7]
+Léctio sancti Evangélii secúndum Lucam
+!Luc 1:26-38
+In illo témpore: Missus est Ángelus Gábriel a Deo in civitátem Galilǽæ, cui nomen Názareth, ad Vírginem desponsátam viro. Et réliqua.
+_
+Homilía sancti Bernárdi Abbátis
+!Homil. 2 super Missus est
+Novum cánticum illud, quod solis dábitur in regno Dei cantáre virgínibus, ipsam vírginum Regínam, imo primam inter céteras esse cantaturam, nemo est qui ámbigat. Puto autem illam, præter illud quod solis licet, cum ómnibus tamen virgínibus ei, ut dixi, comprimine erit, dulcióri quodam atque elegantiori cármine lastificaturam esse civitátem Dei. Hujus ítaque dulcisonos depromere vel exprímere módulos ne ipsárum quidem vírginum ulla digna inveniétur, quia mérito decantándum servábitur illi, quæ sola de partu, et partu divíno gloriátur. Gloriátur, dixi, de partu, non in se, sed in ipso quem péperit. Deus síquidem, (Deus enim est, quem péperit) Matrem suam singulári in cœléstibus donatúrus glória, singulári in terris præveníre curávit et grátia, qua vidélicet ineffabíliter et intácta concíperet, et páreret incorrúpta.
+
+[Responsory7]
+R. Egrediétur virga de radíce Jesse, et flos de radíce ejus ascéndet: 
+* Ecce Virgo concípiet, et páriet Fílium, et vocábitur nomen ejus Emmánuel. 
+V. Joseph fili David, noli timére accípere Maríam cónjugem tuam: quod enim in ea natum est, de Spíritu sancto est.
+R. Ecce Virgo concípiet, et páriet Fílium, et vocábitur nomen ejus Emmánuel. 
+
+[Lectio8 ferialis]
+Deum hujúsmodi decébat natívitas, qua nónnisi de Vírgine nascerétur. Talis congruébat et Vírgini partus, ut non páreret, nisi Deum. Proínde factor hóminum, ut homo fíeret, nascitúrus de hómine, talem sibi ex ómnibus débuit deligere, imo condere matrem, qualem et se decére sciébat, et sibi nóverat placitúram. Vdluit ítaque esse Vírginem, de qua immaculáta immaculátus procéderet, ómnium máculas purgaturus. Vóluit et húmilem, de qua mitis et húmilis corde prodíret, harum in se virtútum necessárium ómnibus, saluberrimumque exémplum ostensúrus. Dedit Vírgini partum, qui ei jam ante et virginitátis inspiraverat votum, et humilitátis prærogaverat méritum. Ut ígitur, quæ Sanctum sanctórum conceptura erat páriter et parittira, sancta esset córpore, accépit donum virginitátis; ut esset et mente, accépit donum humilitátis.
+
+[Lectio8]
+@:Lectio8 ferialis
+(sed féria 1 dicúntur)
+@:Lectio8 ferialis:s/$/~/
+@:Lectio9
+
+[Responsory8]
+R. Beáta Dei Génitrix María, templum Dómini, sacrárium Spíritus sancti,
+* Sola sine exémplo placuísti Dómino nostro Jesu Christo. 
+V. Genuísti qui te fecit, et in ætérnum pérmanes Virgo.
+R. Sola sine exémplo placuísti Dómino nostro Jesu Christo. 
+&Gloria
+R. Sola sine exémplo placuísti Dómino nostro Jesu Christo. 
+
+[Lectio9]
+O admirábilem et omni honóre digníssimam Vírginem! O féminam singuláriter venerándam, super omnes féminas admirábilem, paréntum reparatrícem, posterórum vivificatrícem! Missus est Ángelus ad Vírginem, Vírginem carne, Vírginem mente, Vírginem professióne, Vírginem dénique, qualem descríbit Apóstolus, mente et córpore sanctam, nec nóviter, nec fortúito invéntam, sed a sǽculo eléctam, ab Altíssimo præcógnitam, et sibi præparátam, ab Ángelis servátam, a Pátribus præfiguratam, a Prophétis promíssam.
+
+[Ant Laudes]
+@:Ant Vespera:s/;;.*//gm
+
+[Capitulum Laudes]
+@Commune/C6a:Capitulum Nona
+
+[Ant 2]
+Sancta et immaculáta Maríæ Virgínitas, quibus te láudibus éfferam néscio: quia per te Redemptórem nostrum suscépimus Dóminum nostrum Jesum Christum.
+
+[Ant 3]
+Beáta Dei Génitrix María, Virgo perpétua, sacrárium Spíritus sancti, sola sine exémplo placuísti Dómino nostro Jesu Christo.
+
+[Lectio]
+@Sancti/07-02::s/8-/10-/ s/Ecce.*(En,)/$1/
+
+[Graduale]
+!Cant. 2:2 et 16
+Sicut lílium inter spinas, sic amíca mea inter fílias. 
+V. Diléctus meus mihi, et ego illi, qui páscitur inter lília.
+_
+Allelúja, allelúja. 
+!Cant. 6, 9.
+V. Quæ est ista, quæ progréditur quasi auróra consúrgens, pulchra ut luna, elécta ut sol, terríbilis ut castrórum ácies ordináta? Allelúja.
+
+[GradualeP]
+Allelúja, allelúja. 
+!Judith 15, 10.
+V. Tu glória Jerúsalem, tu lætítia Israël, tu honorificéntia pópuli nostri. Allelúja. 
+!Cant. 4, 7. 
+V. Tota pulchra es, María: et mácula originális non est in te. Allelúja.
+
+[Tractus]
+!Cant. 2:2 et 16
+Sicut lílium inter spinas, sic amíca mea inter fílias. 
+V. Diléctus meus mihi, et ego illi, qui páscitur inter lília.
+_
+!Tractus Judith 13:23
+Benedícta es tu, Virgo María, a Dómino, Deo excélso, præ ómnibus muliéribus super terram. 
+!Ibid. 15, 10. 
+V. Tu glória Jerúsalem, tu lætítia Israël, tu honorificéntia pópuli nostri. 
+!Cant. 4, 7. 
+V. Tota pulchra es, María: et mácula originális non est in te.
+
+[Evangelium]
+@Tempora/Adv3-3::s/-38/-35/ s/Ideóque.*//
+
+[Offertorium]
+Post partum Virgo, invioláta permansísti: Dei Génetrix, intercéde pro nobis. (Allelúja.)
+
+[Secreta]
+Unigéniti tui, Dómine, nobis succúrrat humánitas: ut, qui natus de Vírgine, Matris integritátem non mínuit, sed sacrávit, in Puritátis ejus sollémniis, nostris nos piáculis éxuens, oblatiónem nostram tibi fáciat accéptam Jesus Christus, Dóminus noster: 
+$Qui tecum
+
+[Communio]
+Benedícta et venerábilis es, Virgo María, quæ sine tactu pudóris invénta es Mater Salvatóris. (Allelúja.)
+
+[Postcommunio]
+Sumptis, Dómine, salútis nostræ subsídiis: da, quǽsu- mus, puríssima; Vírginis Maríæ patrocíniis nos ubíque prótegi; in cujus veneratióne hæc tuæ obtúlimus majestáti.
+$Per DOminum

@@ -1,0 +1,18 @@
+@Tempora/Adv4-0
+
+[Lectio3]
+@Tempora/Adv4-0::s/-4/-7/
+5 Vidérunt ínsulæ, et timuérunt: extréma terræ obstupuérunt: appropinquavérunt, et accessérunt.
+6 Unusquísque próximo suo auxiliábitur, et fratri suo dicet: Confortáre.
+7 Confortávit faber ærárius percútiens málleo eum, qui cudébat tunc témporis, dicens: Glútino bonum est: et confortávit eum clavis, ut non moverétur.
+
+[Lectio4]
+@Tempora/Adv4-0::s/$/~/
+@Tempora/Adv4-0:Lectio5
+
+[Lectio5]
+@Tempora/Adv4-0:Lectio6
+Nam si inter hómines ea demum firma amicítia est, quam morum similitúdo sociárit, cum tamen parílitas voluntátum sæpe in réprobos tendat afféctus, quantum nobis optándum atque niténdum est ut in nullo ab iis quæ Deo sunt plácita, discrepémus! De quo dicit prophéta: Quóniam ira in indignatióne ejus, et vita in voluntáte ejus: quia non áliter in nobis erit dígnitas divínæ majestátis, nisi imitátio fúerit voluntátis.
+
+[Lectio6]
+Dicénte ítaque Dómino: Díliges Dóminum Deum tuum ex toto corde tuo, et ex tota mente tua; et díliges próximum tuum sicut teípsum: suscípiat fidélis ánima auctóris sui atque rectóris immarcescíbilem charitátem, totámque se étiam ejus subjíciat voluntáti, in cujus opéribus atque judíciis nihil vacat a veritáte justítiæ, nihil a miseratióne cleméntiæ. Quóniam etsi magnis quis labóribus et multis fatigétur incómmodis, bona est illi causa tolerándi, qui se advérsis vel córrigi intélligit, vel probári. Charitátis vero istíus píetas perfécta esse non póterit, nisi diligátur et próximus. Quo nómine non ii tantum intelligéndi sunt qui nobis amicítia aut propinquitáte jungúntur, sed omnes prorsus hómines, cum quibus nobis natúra commúnis est, sive illi hostes sint, sive sócii; sive líberi, sive servi.

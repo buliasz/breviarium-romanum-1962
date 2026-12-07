@@ -1,0 +1,17 @@
+[Officium]
+SS. Marci et Marcelliani Martyrum
+
+[Rank]
+;;Simplex;;1.1;;vide C3a-1
+(sed rubrica cisterciensis)
+;;Commemoratio et M.;;1;;vide C3a-1
+
+[Rule]
+vide C3a-1;
+
+[Oratio]
+Præsta, quǽsumus, omnípotens Deus: ut, qui sanctórum Mártyrum tuórum Marci et Marcelliáni natalítia cólimus; a cunctis malis imminéntibus eórum intercessiónibus liberémur.
+$Per Dominum
+
+[Lectio93]
+Marcus et Marcelliánus fratres Románi, propter christiánam fidem a Fabiáno duce comprehénsi, ad stípitem alligáti sunt, pédibus clavis confíxis. Ad quos cum ita loquerétur judex: Resipiscite míseri, et vos ipsos ab his cruciátibus erípite: respondérunt: Numquam tam jucúnde epuláti sumus, quam hæc libénter Jesu Christi causa perferimus, in cujus amóre nunc fixi esse cœ́pimus: útinam támdiu nos hæc pati sinat, quámdiu hoc corruptíbili córpore vestíti érimus. Qui diem noctémque in torméntis divínas laudes canéntes, dénique telis transfíxi, ad martýrii glóriam pervenérunt. Quorum córpora via Ardeatína sepúlta sunt.

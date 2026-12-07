@@ -1,0 +1,44 @@
+[Officium]
+S. Augustini Episcopi et Confessoris
+(sed rubrica monastica)
+S. Augustini Episcopi et Confessoris, O. N.
+
+[Rank]
+;;Duplex;;3;;vide C4-1
+
+[Rule]
+vide C4-1;mtv
+9 lectiones
+
+[Oratio]
+Deus, qui Anglórum gentes, prædicatióne et miráculis beáti Augustíni Confessóris tui atque Pontíficis, veræ fídei luce illustráre dignátus es: concéde; ut, ipso interveniénte, errántium corda ad veritátis tuæ rédeant unitátem, et nos in tua simus voluntáte concórdes.
+$Per Dominum
+
+[Lectio4]
+Augustínus Romæ in Lateranénsi cœnóbio mónachus, a Gregório Magno cum secus mónachis fere quadragínta in Angliam missus est anno quingentésimo nonagésimo séptimo, ut gentes illas ad Christum convérteret. Erat eo témpore rex Ethelbertus in Cántio potentíssimus, qui audíta advéntus Augustíni causa, eum cum sóciis Cantuáriam, sui regni metrópolim, invitávit; ibíque manéndi et Christum prædicándi facultátem eídem liberáliter concéssit. Quare sanctus vir prope Cantuáriam oratórium exstrúxit, ubi ipse aliquámdiu consédit, atque apostólicam vivéndi ratiónem cum suis æmulátus est.
+
+[Lectio5]
+Cæléstis doctrína prædicatióne plúrimis firmáta miráculis, ac vitai exémplo sic insulános illos demúlsit, ut eórum plerósque ad christiánam fidem perdúxerit, ac demum regem ipsum, quem cum innúmero suórum comitátu sacro fonte lustrávit, summa cum lætítia Berthæ régiæ uxóris, quæ christiána erat. Olim in Natáli Dómini, cum decem míllibus et ámplius baptísmum in álveo flúminis Eboráci contulísset, quotquot ex iis morbo áliquo affécti erant, cum ánimæ salúte, córporis quoque sanitátem recepísse memóriæ próditum est. Jussu Gregórii ordinátus epíscopus, sedem Cantuáriæ instítuit in ecclésia Salvatóris a se erécta, in qua mónachos óperis sui subsidiários collocávit; et sancti Petri monastérium, quod póstea et a suo nómine dictum est, in suburbánis constrúxit. Idem Gregórius usum pállii cum facultáte ecclesiásticæ hierarchíæ in Anglia instituendas ei concéssit, quo novam étiam operariórum manum misit, nempe Mellítum, Justum, Paulínum, et Rufinianum.
+
+[Lectio6]
+Dispósitis ejus ecclésiæ rebus, sýnodum hábuit Augustínus cum epíscopis atque doctóribus véterum Britonum, qui in Paschæ celebratióne aliusque rítibus ab Ecclésia Romána jamdúdum dissidébant. Sed cum eos neque Apostólicæ Sedis auctoritáte, neque miráculis movére posset ut dissídio cessárent, prophético spíritu eis excídium prænuntiávit. Dénique máximis pro Christo exantlutis labóribus, miráculis clarus, cum Mellítum Londinénsi ecclésiæ præfecísset, Justum Roffénsi, suæ Lauréntium, in cælum migrávit séptimo Kaléndas Júnias, Ethelbérto regnánte, ac sepúltus est in monastério sancti Petri, quod exínde Cantuariénsium Antístitum et áliquot regum conditórium fuit. Ejus cultum fervénti stúdio prosecútæ sunt Anglórum gentes, ac Leo décimus tértius Póntifex Máximus ejus Offícium et Missam ad univérsam exténdit Ecclésiam.
+
+[Lectio94]
+Augustínus, Romæ in Lateranénsi cœnóbio mónachus, a Gregório Magno cum sóciis mónachis fere quadragínta in Angliam missus est, anno quingentésimo nonagésimo séptimo. A rege Ethelbérto Cantuáriam, ejus regni metrópolim, invitátus cum sóciis, prope eam oratórium exstrúxit. Cæléstis doctrínæ prædicatióne plerósque insulános ac regem ipsum ad christiánam fidem perdúxit, summa cum lætítia Berthæ, régiæ uxóris, quæ Christiána erat. Jussu Gregórii ordinátus epíscopus, Sedem Cantuariénsem instítuit, et ab eódem Pontífice usum pállii cum facultáte hierarchíæ in Anglia instituéndæ obtínuit. Máximis demum pro Christo exantlátis labóribus, cum Mellítum Londinénsi ecclésiæ præfecísset, Justum Roffénsi, suæ Lauréntium, in cælum migrávit séptimo kaléndas júnias, et sepúltus est in monastério sancti Petri, quod exínde Cantuariénsium antístitum et áliquot regum conditórium fuit.
+&teDeum
+
+[Lectio7]
+Léctio sancti Evangélii secúndum Lucam
+!Luc 10:1-9
+In illo témpore: Designávit Dóminus et álios septuagínta duos: et misit illos binos ante fáciem suam, in omnem civitátem et locum, quo erat ipse ventúrus. Et réliqua.
+_
+Homilía sancti Gregórii Papæ
+!Homilia 17. in Evang.
+Dóminus et Salvátor noster, fratres caríssimi, aliquándo nos sermónibus, aliquándo vero opéribus ádmonet. Ipsa étenim facta ejus præcépta sunt: quia dum áliquid tácitus facit, quid ágere debeámus innotéscit. Ecce enim binos in prædicatiónem discípulos mittit: quia duo sunt præcépta caritátis, Dei vidélicet amor, et próximi: et minus quam inter duos cáritas habéri non potest. Nemo enim próprie ad semetípsum habére caritátem dícitur: sed diléctio in álterum tendit, ut cáritas esse possit.
+
+[Lectio8]
+Ecce enim binos ad prædicándum discípulos Dóminus mittit: quátenus hoc nobis tácitus ínnuat, quia qui caritátem erga álterum non habet, prædicatiónis offícium suscípere nullátenus debet. Bene autem dícitur, quia misit eos ante fáciem suam in omnem civitátem et locum, quo erat ipse ventúrus. Prædicatóres enim suos Dóminus séquitur: quia prædicátio prǽvenit, et tunc ad mentis nostræ habitáculum Dóminus venit, quando verba exhortatiónis præcúrrunt: atque per hoc véritas in mente suscípitur.
+
+[Lectio9]
+Hinc namque eísdem prædicatóribus Isaías dicit: Paráte viam Dómini, rectas fácite sémitas Dei nostri. Hinc fíliis Psalmísta ait: Iter fácite ei, qui ascéndit super occásum. Super occásum namque Dóminus ascéndit: quia unde in passióne occúbuit, inde majórem suam glóriam resurgéndo manifestávit. Super occásum vidélicet ascéndit; quia mortem quam pértulit, resurgéndo calcávit. Ei ergo qui ascéndit super occásum, iter fácimus, cum nos ejus glóriam vestris méntibus prædicámus, ut eas et ipse post véniens, per amóris sui præséntiam illústret.
+&teDeum

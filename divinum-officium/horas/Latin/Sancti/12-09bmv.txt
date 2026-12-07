@@ -1,0 +1,38 @@
+[Rank]
+De II die infra Octavam Concept. Immac. Beatæ Mariæ Virginis;;Semiduplex;;2.19;;vide Sancti/12-08
+
+[Rule]
+vide Sancti/12-08;
+9 lectiones;
+Doxology=Nat
+No prima Vespera
+(rubrica cisterciensis) Psalmi Feria
+
+[Ant Vespera] (rubrica cisterciensis)
+@Sancti/12-08::s/;;.*//g
+
+[Lectio4]
+Ex Bulla dogmática Pii Papæ IX
+Ineffábilis Deus, cujus viæ misericórdia et véritas, cujus volúntas omnipoténtia, et cujus sapiéntia attíngit a fine usque ad finem fórtiter, et dispónit ómnia suáviter, cum ab omni æternitáte prævíderit luctuosissimam totíus humáni géneris ruínam ex Adámi transgressióne derivandam, atque in mystério a sǽculis abscóndito primum suæ bonitátis opus decréverit per Verbi incarnatiónem sacraménto occultióre complére, ut contra miséricors suum propósitum homo diabólicæ iniquitátis versútia actus in culpam non períret, et quod in primo Adámo casúrum erat, in secúndo felícius erigerétur, ab inítio et ante sǽcula unigénito Fílio suo Matrem, ex qua caro factus in beáta témporum plenitúdine nascerétur, elegit atque ordinávit, tantóque præ creatúris univérsis est prosecútus amóre, ut in illa una sibi propensíssima voluntáte complacuerit.
+
+[Lectio5]
+Quaprópter illam longe ante omnes angélicos spíritus, cunctósque Sanctos cæléstium ómnium charísmatum cópia de thesáuro divinitátis deprómpta ita mirífice cumulávit, ut ipsa ab omni prorsus peccáti labe semper líbera, ac tota pulchra et perfécta eam innocéntiæ et sanctitátis plenitúdinem præ se ferret, qua major sub Deo nullátenus intellígitur et quam præter Deum nemo ássequi cogitándo potest. Et quidem decébat omníno, ut perfectíssimæ sanctitátis splendóribus semper ornáta fulgéret, ac vel ab ipsa originális culpæ labe plane immúnis amplíssimum de antíquo serpénte triúmphum reférret tam venerábilis mater, cui Deus Pater únicum Fílium suum, quem de corde suo æquálem sibi génitum, tamquam seípsum díligit, ita dare dispósuit, ut naturáliter esset unus idémque commúnis Dei Patris et Vírginis Fílius.
+
+[Lectio6]
+Quam originálem augústæ Vírginis innocéntiam cum admirábili ejúsdem sanctitáte præcelsaque Dei Matris dignitáte omníno cohæréntem cathólica Ecclésia, quæ sancto semper edócta Spíritu colúmna est ac firmaméntum veritátis, tamquam doctrínam possidens divínitus accéptam, et cæléstis revelatiónis depósito comprehénsam multíplici continénter ratióne, splendidisque factis magis in dies explicáre, propónere ac fovére numquam déstitit Hanc enim doctrínam ab antiquíssimis tempóribus vigéntem, ac fidélium ánimis pénitus ínsitam, et sacrórum Antístitum curis studiísque per cathólicum orbem mirífice propagátam, ipsa Ecclésia luculentíssime significávit, cum ejúsdem Vírginis Conceptiónem público fidélium cúltui ac veneratióni propónere non dubitávit. Quo illústri quidem facto ipsíus Vírginis Conceptiónem véluti singulárem, miram et a reliquórum hóminum primórdiis longíssime secrétam, et omníno sanctam coléndam exhíbuit, cum Ecclésia nónnisi de Sanctis dies festos concélebret.
+
+[Lectio7]
+Léctio sancti Evangélii secúndum Lucam
+!Luc 1:26-28
+In illo témpore: Missus est Ángelus Gábriel a Deo in civitátem Galilǽæ, cui nomen Názareth, ad Vírginem desponsátam viro, cui nomen erat Joseph, de domo David, et nomen Vírginis María. Et réliqua.
+_
+Homilía sancti Sophrónii Epíscopi
+!Homilia in Deiparæ Annunt.
+Quid missus beátus ille Ángelus ad Vírginem integérrimam dicit? Aut quómodo faustissimum hoc núntium ipsi defert? Ave grátia plena, Dóminus tecum. A gáudio íncipit eam álloqui ille gáudii núntius. Nóverat enim et plane sciébat, núntium illud suum univérsis homínibus atque ómnibus páriter creatúris gáudium paráre, et quóslibet a quibuscúmque dolóres expellere; nóverat, ex divína hujus mystérii cognitióne mundum lúmine collustrari; nóverat, erróris disjici calíginem; nóverat, retúndi mortis acúleum; nóverat, vim corruptiónis infríngi; nóverat, inférno victóriam auférri; nóverat, salútem pérdito affulgere hómini, qui horum malórum jugo jámdiu premebátur, ex quo scílicet a paradísi delíciis expúlsus, et a beáto illo domicílio ejéctus fúerat. Proptérea legatiónis suæ exórdium a gáudio ducit; proptérea sermónibus suis gáudii voces præmíttit; proptérea faustis hisce núntiis gáudium antecédit, útpote quæ ómnibus credéntibus gáudio futúra erant.
+
+[Lectio8]
+Et sane par omníno erat, ut divína gáudii denuntiátio a sermónibus verbísque gáudium elicientibus súmeret inítium. Proptérea enim et Ángelus gáudium ante ómnia renúntiat, quia faustæ legatiónis suæ non ignórat éxitum, ac probe novit collóquium quod habebátur, in totíus mundi gáudium maniféste esse cessúrum. Et profécto quodnam gáudium, aut quænam reperíri potest jucúnditas, quam non longe excédat alloquium ad Vírginem illam beátam ac gáudii paréntem hábitum? Gaude, o supercælestis gáudii génitrix. Gaude, o sublimissimi gáudii nutrix. Gaude, o salutáris gáudii sedes princeps. Gaude o immortális gáudii auctrix. Gaude o ineffábilis gáudii mýsticum diversórium. Gaude, o indeficiéntis gáudii fons beatíssime. Gaude, o gáudii ætérni deiferum cimélium. Gaude, o vivificantis gáudii arbor virentissima. Gaude o innúpta Dei Mater. Gaude, o Virgo post partum integérrima. Gaude, o spectáculum præ mirabílibus ómnibus summe admirándum.
+
+[Lectio9]
+Quisnam tuum éloqui splendórem póterit? Quisnam porténtum, quod ipsa es, enarráre verbis áudeat? Quisnam magnificéntiam tuam effári se posse confídet? Tu hóminum exornásti natúram; tu Angelórum órdines superásti; tu fulgóres Archangelórum obtenebrásti; tu sublímes Thronórum sedes infra te ostendísti; tu altitúdinem Dominatiónum depressisti; tu Principátuum ducátibus præcucurrísti; tu enervasti fortitúdinem Potestátum; tu ipsis Virtútibus poténtior virtus prodiísti; tu Chérubim oculatissimum visum terréstribus óculis vicísti; tu Séraphim sex alas habéntium volátus ánimæ pennis divínitus agitátis transvolasti tu dénique omnem creatúram longe transgréssa es; quippe quæ præ omni creatúra enituísti puritáte; et ómnium creaturárum Conditórem in te excepísti; ipsúmque et sinu tuo gestásti, et genuísti; et sola ex ómnibus creatúris Dei Mater effécta es.
+&teDeum

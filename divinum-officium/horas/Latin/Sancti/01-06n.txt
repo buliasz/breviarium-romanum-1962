@@ -1,0 +1,30 @@
+[Rank]
+Die Sexta Januarii;;Feria;;1.2;;vide Sancti/12-25
+
+[Rule]
+vide Sancti/12-28;
+Feria Te Deum
+
+[Lectio1]
+De Epístola ad Romános
+!Rom 8:12-16
+12 ergo fratres debitóres sumus non carni ut secúndum carnem vivámus 
+13 si enim secúndum carnem vixéritis moriémini si autem Spíritu facta carnis mortificatis vivétis 
+14 quicúmque enim Spíritu Dei agúntur hii fílii sunt Dei 
+15 non enim accepístis spíritum servitútis íterum in timóre sed accepístis Spíritum adoptiónis filiórum in quo clamámus Abba Pater
+16 ipse Spíritus testimónium reddit spirítui nostro quod sumus fílii Dei
+
+[Lectio2]
+!Rom 8:17-20
+17 si autem fílii et herédes herédes quidem Dei coherédes autem Christi si tamen conpatimur ut et conglorificémur 
+18 exístimo enim quod non sunt condígnæ passiónes hujus témporis ad futúram glóriam quæ revelábitur in nobis 
+19 nam expectátio creatúræ revelatiónem filiórum Dei expéctat 
+20 vanitáti enim creatúra subiécta est non volens sed propter eum qui subjécit in spem
+
+[Lectio3]
+!Rom 8:21-25
+21 quia et ipsa creatúra liberábitur a servitúte corruptiónis in libertátem glóriæ filiórum Dei 
+22 scimus enim quod omnis creatúra ingemescit et párturit usque adhuc 
+23 non solum autem illa sed et nos ipsi primítias Spíritus habéntes et ipsi intra nos gémimus adoptiónem filiórum expectántes redemptiónem córporis nostri 
+24 spe enim salvi facti sumus spes autem quæ vidétur non est spes nam quod videt quis quid sperat 
+25 si autem quod non vidémus sperámus per patiéntiam expectámus

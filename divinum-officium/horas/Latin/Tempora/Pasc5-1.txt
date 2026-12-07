@@ -1,0 +1,50 @@
+[Officium]
+Feria Secunda in Rogationibus
+
+[Rank]
+;;Feria major;;2.1
+
+[Rank] (rubrica 1930)
+;;Feria major;;4.9
+
+[Rule]
+Una Antiphona
+Laudes Litania
+no Te Deum
+
+[Lectio1]
+Léctio sancti Evangélii secúndum Lucam
+!Luc 11:5-13
+In illo témpore: Dixit Jesus discípulis suis: Quis vestrum habébit amícum, et ibit ad illum média nocte, et dicet illi: Amíce, cómmoda mihi tres panes. Et réliqua.
+_
+Homilía sancti Ambrósii Epíscopi
+!Liber 7 in Lucæ cap. 11
+Álius præcépti locus est, ut ómnibus moméntis, non solum diébus, sed étiam nóctibus, orátio deferátur. Vides enim, quod iste qui média nocte perréxit, tres panes ab amíco suo póstulans, et in ipsa peténdi intentióne persístens, non defraudétur orátis. Qui sunt isti tres panes, nisi mystérii cæléstis aliméntum? Quod si díligas Dóminum Deum tuum, non solum tibi, sed étiam áliis póteris emeréri. Quis autem amícior nobis, quam qui pro nobis corpus suum trádidit?
+
+[Responsory1]
+@Tempora/Pasc4-1:Responsory1
+
+[Lectio2]
+Ab hoc média nocte panes David pétiit, et accépit. Pétiit enim, quando dicébat: Média nocte surgébam ad confiténdum tibi. Ídeo méruit hos panes, quos appósuit nobis edéndos. Pétiit cum dicit: Lavábo per síngulas noctes lectum meum. Neque enim tímuit, ne excitáret dormiéntem, quem scit semper vigilántem. Et ídeo scriptórum mémores, nóctibus ac diébus oratióni instántes, peccátis nostris véniam postulémus.
+
+[Responsory2]
+@Tempora/Pasc4-1:Responsory2
+
+[Lectio3]
+Nam si ille tam sanctus, et qui regni erat necessitátibus occupátus, sépties in die laudem Dómino dicébat, matutínis, et vespertínis sacrifíciis semper inténtus; quid nos fácere opórtet, qui eo ámplius rogáre debémus, quo frequéntius carnis ac mentis fragilitáte delínquimus, ut de via lassis, et istíus ævi cursu, ac vitæ hujus anfráctu gráviter fatigátis, panis refectiónis deésse non possit, qui hóminis corda confírmet? Nec solum média nocte Dóminus, sed ómnibus prope docet vigilándum esse moméntis. Venit enim et vespertína, et secúnda, et tértia vigília: et pulsáre consuévit. Beáti ítaque servi illi, quos cum vénerit Dóminus, invénerit vigilántes.
+
+[Responsory3]
+@Tempora/Pasc4-1:Responsory3
+
+[Ant 2]
+Pétite, et accipiétis: * quǽrite, et inveniétis: pulsáte, et aperiétur vobis, allelúja.
+
+[Oratio 2]
+Præsta, quǽsumus, omnípotens Deus: ut, qui in afflictióne nostra de tua pietáte confídimus; contra advérsa ómnia, tua semper protectióne muniámur.
+$Per Dominum.
+
+[Ant 3]
+Ipse enim Pater amat * vos, quia vos me amástis, et credidístis, allelúja.
+
+[Oratio 3]
+@Tempora/Pasc5-0:Oratio

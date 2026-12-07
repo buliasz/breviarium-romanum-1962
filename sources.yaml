@@ -1,0 +1,25 @@
+# Sources of the texts in this repository. files.yaml gives the source of every file; the check
+# (tools/check_files.py) rejects a file that no entry of files.yaml covers and a source id that is
+# not listed here.
+#
+# - id: …            # used in files.yaml
+#   title: …         # required
+#   author: …        # optional
+#   license: …       # required
+#   url: …           # optional
+#   notes: …         # optional
+- id: divinum-officium
+  title: Divinum Officium
+  author: Laszlo Kiss and the Divinum Officium Project
+  license: MIT
+  url: https://github.com/DivinumOfficium/divinum-officium
+  notes: >-
+    Transcription, file structure, rules and calendar tables. Files are copied without changes;
+    the commit is recorded in divinum-officium/UPSTREAM.
+- id: breviarium-romanum-latin
+  title: Breviarium Romanum (Latin)
+  license: Public domain
+  notes: >-
+    As transcribed by Divinum Officium from the Ratisbon 1888 edition, corrected after editions of
+    1943-1946 and the Desclée/Mame edition of 1962; the Psalter of St Pius X (1911) and the
+    Sixto-Clementine Vulgate.
