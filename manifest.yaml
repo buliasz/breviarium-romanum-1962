@@ -1,6 +1,7 @@
 package.id: breviarium-1962
 package.name: Breviarium Romanum 1962
 package.engine: rubrics-1962
+package.language: la
 package.languages: [la]
 schema.version: "1"
 package.require-sources: "true"
