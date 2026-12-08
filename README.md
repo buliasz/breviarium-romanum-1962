@@ -33,6 +33,21 @@ python3 tools/import_divinum_officium.py /path/to/do        # copy the listed fi
 python3 tools/check_files.py                                 # every file has a listed source
 ```
 
+## Conformance with Divinum Officium
+
+The app's engine must give the same office as Divinum Officium. `tools/do-reference/ordo.pl` (Perl, run against a
+Divinum Officium checkout) writes the reference ordo of a span of days: office, rank, commemorations at Lauds and
+Vespers, concurrence. The reference is generated locally and not committed (`reference/` is ignored):
+
+```bash
+mkdir -p reference
+perl tools/do-reference/ordo.pl /path/to/divinum-officium 2025-01-01 2027-12-31 > reference/ordo-2025-2027.tsv
+```
+
+`Rubrics1962ConformanceTest` of the app ([docs/BREVIARY_1962.md](https://github.com/buliasz/liturgia-horarum-app/blob/main/docs/BREVIARY_1962.md))
+compares the engine with it, with this repository checked out next to the app. Documented differences go into
+`reference/ordo-differences.txt`.
+
 ## Licence
 
 MIT (see [LICENSE](LICENSE) and [NOTICE](NOTICE)). The liturgical texts are in the public
