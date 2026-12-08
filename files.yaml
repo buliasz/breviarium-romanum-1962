@@ -14,6 +14,13 @@
 - from: web/www/horas/Latin/Psalterium/**/*
   to: horas/Latin/Psalterium
   sources: [breviarium-romanum-latin, divinum-officium]
+# One monastic file: Sancti/01-06 includes a line of its [AntMatutinumM].
+- from: web/www/horas/Latin/SanctiM/*01-06.txt
+  to: horas/Latin/SanctiM
+  sources: [breviarium-romanum-latin, divinum-officium]
+- from: web/www/horas/Latin/Martyrologium/**/*
+  to: horas/Latin/Martyrologium
+  sources: [martyrologium-romanum-latin, divinum-officium]
 - from: web/www/horas/Ordinarium/**/*
   to: horas/Ordinarium
   sources: [breviarium-romanum-latin, divinum-officium]

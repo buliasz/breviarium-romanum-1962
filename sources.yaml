@@ -23,3 +23,9 @@
     As transcribed by Divinum Officium from the Ratisbon 1888 edition, corrected after editions of
     1943-1946 and the Desclée/Mame edition of 1962; the Psalter of St Pius X (1911) and the
     Sixto-Clementine Vulgate.
+- id: martyrologium-romanum-latin
+  title: Martyrologium Romanum (Latin)
+  license: Public domain
+  notes: >-
+    The Roman Martyrology read at Prime, as transcribed by Divinum Officium; with the lunar day
+    computed by the engine.
