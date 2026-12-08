@@ -73,6 +73,13 @@ for (; $t <= $end; $t += 86400) {
   our (@trank, @srank, %tempora, %saint) = ();
   our $dayofweek = day_of_week($day, $month, $year);
   our @dayname = (getweek($day, $month, $year, 0, 0), '', '');
+  # the variant of the office of Our Lady on Saturday, as precedence() sets it
+  $C10 = 'C10'
+    . (($dayname[0] =~ /Adv/i) ? 'a'
+    : ($month == 1 || ($month == 2 && $day == 1)) ? 'b'
+    : ($dayname[0] =~ /(Epi|Quad)/i) ? 'c'
+    : ($dayname[0] =~ /Pasc/i) ? 'Pasc'
+    : '');
 
   our $hora = 'Laudes';
   occurrence($day, $month, $year, $version, $dioecesis, 0);

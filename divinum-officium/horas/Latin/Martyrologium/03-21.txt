@@ -1,0 +1,39 @@
+[Titulus]
+Duodécimo Kaléndas Aprílis
+
+[Martyrologium]
+@:Benedicti
+
+@:Birilli
+
+@:Alexandriae-Constantio
+
+@:Philemonis-Domnini
+
+@:Serapionis-Thmueos
+
+@:Lupicini
+
+@:Nicolai-Flue
+(rubrica 1570 aut rubrica 1617 aut rubrica 1888 aut rubrica 1906 omittitur)
+
+[Benedicti]
+In monte Cassíno natális sancti Benedícti Abbátis, qui in Occidénte fere collápsam Monachórum disciplínam restítuit ac mirífice propagávit; cujus vitam, virtútibus et miráculis gloriósam, beátus Gregórius Papa conscrípsit.
+
+[Birilli]
+Cátanæ, in Sicília, sancti Birilli, qui, a beáto Petro ordinátus Epíscopus, ibídem, cum multos Gentílium convertísset ad fidem, in última senectúte quiévit in pace.
+
+[Alexandriae-Constantio]
+Alexandríæ commemorátio sanctórum Mártyrum, qui, sub Constántio Imperatóre et Præfécto Philágrio, irruéntibus Ariánis et Gentílibus in Ecclésias, in die Parascéves cæsi sunt.
+
+[Philemonis-Domnini]
+Eódem die sanctórum Mártyrum Philémonis et Domníni.
+
+[Serapionis-Thmueos]
+Alexandríæ beáti Serapiónis, Anachorétæ et Epíscopi Thmúeos, magnárum virtútum viri; qui, Arianórum furóre in exsílium actus, Conféssor migrávit ad Dóminum.
+
+[Lupicini]
+In território Lugdunénsi sancti Lupicíni Abbátis, cujus vita ob sanctitátis et miraculórum glóriam fuit illústris.
+
+[Nicolai-Flue]
+In loco Ranft, prope Sachseln, in Helvetia, sancti Nicolái de Flüe, patris famílias, dein Anachorétæ, arctíssima pæniténtia et mundi contémptu insígnis, ab Helvetiis pater pátriæ appelláti, quem Pius Papa Duodécimus Sanctórum fastis adscrípsit.
