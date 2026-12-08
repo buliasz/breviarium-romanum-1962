@@ -5,9 +5,15 @@ edition) as a text package for the [Liturgia Horarum](https://github.com/buliasz
 app: all hours (Matins, Lauds, Prime, Terce, Sext, None, Vespers, Compline), the whole year,
 the General Roman Calendar of 1960 with precedence and commemorations.
 
-**Status: in development.** The Latin texts are imported; the app engine (`rubrics-1962`) is
-being written. English and Polish translations will follow, limited to texts whose licence is
-certain (see [sources.yaml](sources.yaml)).
+The texts are in Latin only. The app (version with the `rubrics-1962` engine) ships this package
+and updates it from the releases of this repository. Its engine gives the same calendar and the
+same text of every hour as Divinum Officium (2025–2027, see below).
+
+## Releases
+
+A tag `vYYYY.MM.DD` (the date of the release, never a semantic version) starts the Package
+workflow: it builds `package.zip` with the app's `content-tool` and attaches it to the release.
+The app downloads the latest release.
 
 ## Source: Divinum Officium
 
@@ -20,7 +26,7 @@ Divinum Officium; this repository is refreshed from it.
 
 ```
 divinum-officium/
-  horas/Latin/{Tempora,Sancti,Commune,Psalterium}/   Latin texts
+  horas/Latin/{Tempora,Sancti,Commune,Psalterium,SanctiM}/   Latin texts (SanctiM: martyrology)
   horas/Ordinarium/                                   order of each hour
   Tabulae/                                            calendars and transfer tables
 ```
@@ -44,9 +50,17 @@ mkdir -p reference
 perl tools/do-reference/ordo.pl /path/to/divinum-officium 2025-01-01 2027-12-31 > reference/ordo-2025-2027.tsv
 ```
 
-`Rubrics1962ConformanceTest` of the app ([docs/BREVIARY_1962.md](https://github.com/buliasz/liturgia-horarum-app/blob/main/docs/BREVIARY_1962.md))
-compares the engine with it, with this repository checked out next to the app. Documented differences go into
-`reference/ordo-differences.txt`.
+`tools/do-reference/hours.pl` writes the reference text of the hours (Latin, tags removed), one file per day:
+
+```bash
+perl tools/do-reference/hours.pl /path/to/divinum-officium 2026-12-08 Matutinum Laudes Prima Tertia Sexta Nona Vespera Completorium \
+  > reference/hours/2026/2026-12-08.txt
+```
+
+`Rubrics1962ConformanceTest` and `Rubrics1962HoursConformanceTest` of the app
+([docs/BREVIARY_1962.md](https://github.com/buliasz/liturgia-horarum-app/blob/main/docs/BREVIARY_1962.md))
+compare the engine with them, with this repository checked out next to the app. Documented differences go into
+`reference/ordo-differences.txt` and `reference/hours-differences.txt`; both are empty.
 
 ## Licence
 
