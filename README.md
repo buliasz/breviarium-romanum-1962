@@ -59,8 +59,8 @@ perl tools/do-reference/hours.pl /path/to/divinum-officium 2026-12-08 Matutinum 
 
 `Rubrics1962ConformanceTest` and `Rubrics1962HoursConformanceTest` of the app
 ([docs/BREVIARY_1962.md](https://github.com/buliasz/liturgia-horarum-app/blob/main/docs/BREVIARY_1962.md))
-compare the engine with them, with this repository checked out next to the app. Documented differences go into
-`reference/ordo-differences.txt` and `reference/hours-differences.txt`; both are empty.
+compare the engine with them, with this repository checked out next to the app. Known differences would be listed in
+`reference/ordo-differences.txt` and `reference/hours-differences.txt`; there are none, so these files do not exist.
 
 ## Licence
 
